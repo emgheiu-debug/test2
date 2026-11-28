@@ -3,4 +3,6 @@
 ;> mai a bận ròi e, để có rảnh a nhắn nhe e<br>
 ;> lỡ mà năm sau a nghèo cả năm, nghèo lâu dài mình chịu khó đùm bọc nhau đi e<br>
 ;> nghèo thì ở chung a phụ việc nhà e nhìu hơn<br>
-;> làm lương dưới 10 củ là nghèo, từ 10 đến 15 là tạm, trên 15 là hơi khá khá, còn trên 30 là dư giả e
+;> làm lương dưới 10 củ là nghèo, từ 10 đến 15 là tạm, trên 15 là hơi khá khá, còn trên 30 là dư giả <br>
+;> mai thì a vẫn chạy bộ như bth thôi e<br>
+;> sáng thì a bận xíu khi nào xong a về thôi e
