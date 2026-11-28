@@ -9,4 +9,5 @@
 ;> nửa ngủ chung a thỉnh thoảng nungfd cái làm tình đi e, ngủ chung thường thì có nắc ròi e mà nắc nhìu nắc ít thôi<br>
 ;> ngủ chung cho bóp nắn mò chem chép cái e<br>
 ;> ngủ chung là phải nungfd mò mẫm nắc chứ e, tùy hôm e<br>
-;> tại dễ nungfg e mà chỉ có đôi ta
+;> tại dễ nungfg e mà chỉ có đôi ta, thì có 2 người trong nơi riêng tư thì dễ xảy ra chuyện đụ ròi e<br>
+;> 
