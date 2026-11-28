@@ -10,4 +10,6 @@
 ;> ngủ chung cho bóp nắn mò chem chép cái e<br>
 ;> ngủ chung là phải nungfd mò mẫm nắc chứ e, tùy hôm e<br>
 ;> tại dễ nungfg e mà chỉ có đôi ta, thì có 2 người trong nơi riêng tư thì dễ xảy ra chuyện đụ ròi e<br>
-;> 
+;> nắc nhìu khi sướng quá thành thói quen 1 tháng nắc lai rai, tuần nắc vài lần z đó e<br>
+;> đã quá mà<br>
+;> mà khuya ròi a ngủ nhe, mai a bận, ngủ ngon vợ, bớt coi phim heo đi e
