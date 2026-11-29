@@ -15,4 +15,4 @@
 ;> e mặc áo ngực chắc size D E gì quá<br>
 ;> cúp D cup E<br>
 ;> tối ngủ thả rông a mò dú, moclon cho<br>
-;> ngủ chung là có thả mò móc nắc bất cứ lúc nào thôi e
+;> ngủ chung là có thả mò móc nắc bất cứ lúc nào thôi e, kiểu dễ nungfd ý e
