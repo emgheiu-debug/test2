@@ -7,4 +7,7 @@
 ;> nói chung a đi làm là a lo cho a à e, cũng ko có lo cha lo mẹ gì đâu e<br>
 ;> mấy đứa đc cha mẹ lo thì nó đi làm nó phụ gia đình chút đỉnh thôi e, còn a có lo gì mấy nên mình làm tiền ít thì mình ưu tiên lo thân mình<br>
 ;> a ko có đam mê xe cộ nên là 125cc chạy đc ròi e<br>
-;> a thì a thích có nhà đẹp thu nhập tốt thôi e
+;> a thì a thích có nhà đẹp thu nhập tốt thôi e<br>
+;> a đi làm a thấy nhìu ng thích lo chuyện bao đồng nữa e, ròi nó chia bè chia phái hùa nhau nữa<br>
+;> éo phải ai cũng giống a, ai làm gì kệ ko đụng tới mình là đc, mỗi tháng nhận lương đều đều làm ko hợp thì nghỉ<br>
+;> thích hơn thua dạy đời nữa, cũng là phận làm công ăn lương, ngộ hen e
