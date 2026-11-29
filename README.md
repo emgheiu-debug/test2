@@ -2,5 +2,6 @@
 ;> thôi chắc mai a chạy bộ đi nay a bận ròi, vớ lỡ giặt hết ròi e<br>
 ;> chiều giờ a ngủ quên e, để tối tối a nhắn nhe e<br>
 ;> tháng 12 sợ a bận việc khác để a xắp xếp lại<br>
-;> a có lịch học bằng A1 vào chủ nhật ý e
- 
+;> a có lịch học bằng A1 vào chủ nhật ý e<br>
+;> xe 125cc thôi e, để đi đường cho an tâm ròi mua con xe chạy<br>
+;> nói chung a đi làm là a lo cho a à e, cũng ko có lo cha lo mẹ gì đâu e
