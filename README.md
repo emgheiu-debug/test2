@@ -13,4 +13,5 @@
 ;> thích hơn thua dạy đời nữa, cũng là phận làm công ăn lương, ngộ hen e<br>
 ;> e ngoài thích làm tình vs a còn thích gì nữa hem<br>
 ;> e mặc áo ngực chắc size D E gì quá<br>
-;> 
+;> cúp D cup E<br>
+;> tối ngủ thả rông a mò dú, moclon cho 
