@@ -5,4 +5,6 @@
 ;> a có lịch học bằng A1 vào chủ nhật ý e<br>
 ;> xe 125cc thôi e, để đi đường cho an tâm ròi mua con xe chạy<br>
 ;> nói chung a đi làm là a lo cho a à e, cũng ko có lo cha lo mẹ gì đâu e<br>
-;> mấy đứa đc cha mẹ lo thì nó đi làm nó phụ gia đình chút đỉnh thôi e, còn a có lo gì mấy nên mình làm tiền ít thì mình ưu tiên lo thân mình
+;> mấy đứa đc cha mẹ lo thì nó đi làm nó phụ gia đình chút đỉnh thôi e, còn a có lo gì mấy nên mình làm tiền ít thì mình ưu tiên lo thân mình<br>
+;> a ko có đam mê xe cộ nên là 125cc chạy đc ròi e<br>
+;> a thì a thích có nhà đẹp thu nhập tốt thôi e
