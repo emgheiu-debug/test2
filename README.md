@@ -19,4 +19,6 @@
 ;> ngủ 1 mình thì ít có nungfd hơn thôi e<br>
 ;> tại nay a ngủ buổi chiều 1 tí ròi nên giờ a chưa bùn ngủ e<br>
 ;> e ngủ vs a chắc hay ướt quần lắm, tại nungfd suốt, con chêm ko bao giờ khô đc<br>
-;> lót cái khăn dưới đít ròi sáng thay quần thôi e, a mò chêm, a nắc, nút vú thì thôi ròi lun
+;> lót cái khăn dưới đít ròi sáng thay quần thôi e, a mò chêm, a nắc, nút vú thì thôi ròi lun<br>
+;> bím ướt lông lun<br>
+;> a ngủ nhen e, mai a nhắn tiếp
