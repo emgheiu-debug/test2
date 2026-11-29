@@ -4,4 +4,5 @@
 ;> tháng 12 sợ a bận việc khác để a xắp xếp lại<br>
 ;> a có lịch học bằng A1 vào chủ nhật ý e<br>
 ;> xe 125cc thôi e, để đi đường cho an tâm ròi mua con xe chạy<br>
-;> nói chung a đi làm là a lo cho a à e, cũng ko có lo cha lo mẹ gì đâu e
+;> nói chung a đi làm là a lo cho a à e, cũng ko có lo cha lo mẹ gì đâu e<br>
+;> mấy đứa đc cha mẹ lo thì nó đi làm nó phụ gia đình chút đỉnh thôi e, còn a có lo gì mấy nên mình làm tiền ít thì mình ưu tiên lo thân mình
