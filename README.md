@@ -16,4 +16,6 @@
 ;> cúp D cup E<br>
 ;> tối ngủ thả rông a mò dú, moclon cho<br>
 ;> ngủ chung là có thả mò móc nắc bất cứ lúc nào thôi e, kiểu dễ nungfd ý e<br>
-;> ngủ 1 mình thì ít có nungfd hơn thôi e
+;> ngủ 1 mình thì ít có nungfd hơn thôi e<br>
+;> tại nay a ngủ buổi chiều 1 tí ròi nên giờ a chưa bùn ngủ e<br>
+;> e ngủ vs a chắc hay ướt quần lắm, tại nungfd suốt
