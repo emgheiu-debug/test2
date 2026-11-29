@@ -11,4 +11,6 @@
 ;> a đi làm a thấy nhìu ng thích lo chuyện bao đồng nữa e, ròi nó chia bè chia phái hùa nhau nữa<br>
 ;> éo phải ai cũng giống a, ai làm gì kệ ko đụng tới mình là đc, mỗi tháng nhận lương đều đều làm ko hợp thì nghỉ<br>
 ;> thích hơn thua dạy đời nữa, cũng là phận làm công ăn lương, ngộ hen e<br>
-;> e ngoài thích làm tình vs a còn thích gì nữa hem
+;> e ngoài thích làm tình vs a còn thích gì nữa hem<br>
+;> e mặc áo ngực chắc size D E gì quá<br>
+;> 
