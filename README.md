@@ -3,4 +3,5 @@
 ;> a giờ bùn ngủ quá e<br>
 ;> a giờ đâu có tiền tích lũy qq gì đâu e<br>
 ;> a giờ định mua đồ lặt vặt nữa mà ko có tiền<br>
-;> hy vọng năm sau khá hơn thôi e, xe thì chắc mua góp thôi e
+;> hy vọng năm sau khá hơn thôi e, xe thì chắc mua góp thôi e<br>
+;> a nghèo riết quen ròi hết xì trét ròi e
