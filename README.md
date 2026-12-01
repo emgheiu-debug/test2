@@ -10,4 +10,5 @@
 ;> tháng làm 5 triệu ko đủ thì 10 triệu ko đủ nữa thì 30 triệu, ko nữa thì 100 triệu, ko nữa thì 200 triệu<br>
 ;> sao mà éo đủ đc hen e<br>
 ;> đời người chỉ cần vài chục tỉ là đủ ròi, chứ sao ko đủ đc hen e<br>
-;> đó là tư duy của người an phận, biết đủ là đủ thế nào....
+;> đó là tư duy của người an phận, biết đủ là đủ thế nào....<br>
+;> làm tiền ít sống chật vật lắm e
