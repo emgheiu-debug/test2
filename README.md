@@ -11,4 +11,5 @@
 ;> sao mà éo đủ đc hen e<br>
 ;> đời người chỉ cần vài chục tỉ là đủ ròi, chứ sao ko đủ đc hen e<br>
 ;> đó là tư duy của người an phận, biết đủ là đủ thế nào....<br>
-;> làm tiền ít sống chật vật lắm e
+;> làm tiền ít sống chật vật lắm e, cả cuộc đời chỉ nghĩ tới ăn ko có nghĩ tới mua này mua kia, xây nhà, có gia đình thì lương thấp vẫn đủ<br>
+;> thôi mà a ngủ nhen, ngủ sớm đi e nhe
