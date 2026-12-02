@@ -8,4 +8,6 @@
 ;> chắc rảnh thì tăng lên 1 tuần 2 lần e, bù cho tuần bận e<br>
 ;> định mua 2 món đồ dùng hằng ngày mà shop này ko có bán đành đợi z e, đợi vài tháng =)))<br>
 ;> mún mua màu đen mà có màu trắng ko, màu trắng dễ dơ vs cũ lắm e<br>
-;> mua 2 món cũng loanh quanh 2 triệu mắc vãi, mà xài tốt là oke e
+;> mua 2 món cũng loanh quanh 2 triệu mắc vãi, mà xài tốt là oke e<br>
+;> a nghèo mà có máu sài sang e<br>
+;> khuya ròi a ngủ nhe e, bùn ngủ quá, ngủ sớm đi e
