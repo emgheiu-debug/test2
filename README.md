@@ -7,4 +7,5 @@
 ;> mấy năm luxubu hem tập gym lun e, để hôm nào tập bù<br>
 ;> chắc rảnh thì tăng lên 1 tuần 2 lần e, bù cho tuần bận e<br>
 ;> định mua 2 món đồ dùng hằng ngày mà shop này ko có bán đành đợi z e, đợi vài tháng =)))<br>
-;> mún mua màu đen mà có màu trắng ko, màu trắng dễ dơ vs cũ lắm e
+;> mún mua màu đen mà có màu trắng ko, màu trắng dễ dơ vs cũ lắm e<br>
+;> mua 2 món cũng loanh quanh 2 triệu mắc vãi, mà xài tốt là oke e
