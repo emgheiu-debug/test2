@@ -10,4 +10,6 @@
 ;> có gia đình có e chăm có con cái<br>
 ;> a đi tắm đã e, lát a nhắn<br>
 ;> kiếp người ko cần quá giàu e, dư giả để đi du lịch, lo cho gia đình có nhà cửa đất đai là đc ròi e<br>
-;> giờ a thấy mua đồ online còn fake đánh giá nữa e ghê quá
+;> giờ a thấy mua đồ online còn fake đánh giá nữa e ghê quá<br>
+;> hay là mấy shop đó nó tự đặt hàng freeship nhờ voucher của tiktok hay shoppe họ tự cho xong tự đặt tự nhận tự đánh giá ta<br>
+;> hay mấy sàn đó bảo mật nó ko đc tốt nên bị hack xong fake, a cũng éo biết
