@@ -8,4 +8,5 @@
 ;> a thì a mún có nhìu tiền có cuộc sống tốt<br>
 ;> có nhà cửa ngon lành dư giả tiền bạc công việc ổn định thu nhập tốt<br>
 ;> có gia đình có e chăm có con cái<br>
-;> a đi tắm đã e, lát a nhắn
+;> a đi tắm đã e, lát a nhắn<br>
+;> kiếp người ko cần quá giàu e, dư giả để đi du lịch, lo cho gia đình có nhà cửa đất đai là đc ròi e
