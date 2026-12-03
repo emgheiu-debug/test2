@@ -9,4 +9,5 @@
 ;> có nhà cửa ngon lành dư giả tiền bạc công việc ổn định thu nhập tốt<br>
 ;> có gia đình có e chăm có con cái<br>
 ;> a đi tắm đã e, lát a nhắn<br>
-;> kiếp người ko cần quá giàu e, dư giả để đi du lịch, lo cho gia đình có nhà cửa đất đai là đc ròi e
+;> kiếp người ko cần quá giàu e, dư giả để đi du lịch, lo cho gia đình có nhà cửa đất đai là đc ròi e<br>
+;> giờ a thấy mua đồ online còn fake đánh giá nữa e ghê quá
