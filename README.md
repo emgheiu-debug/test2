@@ -6,4 +6,6 @@
 ;> mình gà tính theo gà thôi e, hồi đi học có đứa a học chung thi bằng lái xe máy 4 lần mới đậu<br>
 ;> cũng tùy thôi e<br>
 ;> a thì a mún có nhìu tiền có cuộc sống tốt<br>
-;> có nhà cửa ngon lành dư giả tiền bạc công việc ổn định thu nhập tốt
+;> có nhà cửa ngon lành dư giả tiền bạc công việc ổn định thu nhập tốt<br>
+;> có gia đình có e chăm có con cái<br>
+;> a đi tắm đã e, lát a nhắn
