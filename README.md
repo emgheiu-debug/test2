@@ -1,3 +1,8 @@
 ;> a nhô e<br>
 ;> để coi chủ nhật này a ghé sài gòn đc hem a nhắn<br>
-;> có duyên thì a nghỉ chỗ hiện tại làm công việc để mình thuận tiện gặp nhau e
+;> có duyên thì a nghỉ chỗ hiện tại làm công việc để mình thuận tiện gặp nhau e<br>
+;> sợ mốt kẹt lịch học bằng lái ý e, a thi A1 đơn giản thôi e<br>
+;> có người ngta thi bằng ôtô 1 lần đậu ròi, còn a thi xe 125cc còn sợ rớt =)))<br>
+;> mình gà tính theo gà thôi e, hồi đi học có đứa a học chung thi bằng lái xe máy 4 lần mới đậu<br>
+;> cũng tùy thôi e<br>
+;> 
