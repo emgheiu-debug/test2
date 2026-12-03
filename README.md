@@ -5,4 +5,5 @@
 ;> có người ngta thi bằng ôtô 1 lần đậu ròi, còn a thi xe 125cc còn sợ rớt =)))<br>
 ;> mình gà tính theo gà thôi e, hồi đi học có đứa a học chung thi bằng lái xe máy 4 lần mới đậu<br>
 ;> cũng tùy thôi e<br>
-;> a thì a mún có nhìu tiền có cuộc sống tốt
+;> a thì a mún có nhìu tiền có cuộc sống tốt<br>
+;> có nhà cửa ngon lành dư giả tiền bạc công việc ổn định thu nhập tốt
