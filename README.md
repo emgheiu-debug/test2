@@ -1,3 +1,4 @@
 ;> a nhô e<br>
 ;> cơm nước đi tí a nhắn nhe e<br>
-;> giờ a mún mua gì toàn hết size hết màu hết hàng ko, thôi đợi z, chứ giờ cũng ko có tiền mà mua e
+;> giờ a mún mua gì toàn hết size hết màu hết hàng ko, thôi đợi z, chứ giờ cũng ko có tiền mà mua e<br>
+;> lâu lâu lên coi có thì mua thôi e, đâu có gì gấp
