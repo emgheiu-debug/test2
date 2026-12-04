@@ -3,4 +3,6 @@
 ;> giờ a mún mua gì toàn hết size hết màu hết hàng ko, thôi đợi z, chứ giờ cũng ko có tiền mà mua e<br>
 ;> lâu lâu lên coi có thì mua thôi e, đâu có gì gấp<br>
 ;> có sớm thì tốt thôi e<br>
-;> a cũng có đi đâu đâu mà nôn mua quần áo hen e
+;> a cũng có đi đâu đâu mà nôn mua quần áo hen e<br>
+;> a mượn tiền bạn a mua đồ ròi e<br>
+;> có lương trả, vs lại tuần sau a bận ròi e
