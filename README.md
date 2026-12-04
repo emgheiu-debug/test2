@@ -7,4 +7,5 @@
 ;> a mượn tiền bạn a mua đồ ròi e<br>
 ;> có lương trả, vs lại tuần sau a bận ròi e<br>
 ;> a nghèo mà a nói e ròi, sống thiếu trước hụt sau<br>
-;> đó là a sống có mình a thôi nhen e, còn có gia đình nữa thì chắc a ốm nhom suy dinh dưỡng lun
+;> đó là a sống có mình a thôi nhen e, còn có gia đình nữa thì chắc a ốm nhom suy dinh dưỡng lun<br>
+;> mới giờ mà a hơi bùn ngủ ròi e
