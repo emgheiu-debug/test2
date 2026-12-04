@@ -1,4 +1,6 @@
 ;> a nhô e<br>
 ;> cơm nước đi tí a nhắn nhe e<br>
 ;> giờ a mún mua gì toàn hết size hết màu hết hàng ko, thôi đợi z, chứ giờ cũng ko có tiền mà mua e<br>
-;> lâu lâu lên coi có thì mua thôi e, đâu có gì gấp
+;> lâu lâu lên coi có thì mua thôi e, đâu có gì gấp<br>
+;> có sớm thì tốt thôi e<br>
+;> a cũng có đi đâu đâu mà nôn mua quần áo hen e
