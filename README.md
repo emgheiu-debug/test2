@@ -5,4 +5,5 @@
 ;> a đi tắm ròi a ngủ cái e, bùn ngủ quá<br>
 ;> nào mình ở chung vs nhau e<br>
 ;> nay đi ngoài đường mặt a bụi ko à e<br>
-;> e nữa làm vợ a đi
+;> e nữa làm vợ a đi<br>
+;> a giờ skinecare xong ngủ e
