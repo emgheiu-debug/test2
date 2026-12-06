@@ -4,4 +4,5 @@
 ;> a bùn ngủ quá e<br>
 ;> a đi tắm ròi a ngủ cái e, bùn ngủ quá<br>
 ;> nào mình ở chung vs nhau e<br>
-;> nay đi ngoài đường mặt a bụi ko à e
+;> nay đi ngoài đường mặt a bụi ko à e<br>
+;> e nữa làm vợ a đi
