@@ -3,4 +3,5 @@
 ;> a nghèo quá đi chơi vs e éo biết ăn uống gì<br>
 ;> công việc của a thì tạm đc mà nên nghỉ để có cuộc sống tốt hơn tại gì làm lâu cũng ko lên lương<br>
 ;> làm thì có ăn ổn định thôi e, nếu mà lương như này thì chỉ đủ lo thân ăn sống lay lắt thôi e, thêm khoản tình phí đi chơi chắc chắn là kham ko nổi ròi e<br>
-;> hôm bữa đi chơi a mượn tiền con bạn á
+;> hôm bữa đi chơi a mượn tiền con bạn á<br>
+;> a biết làm món bột chiên của người hoa nè e, bột + nước tương a mua trên sộp pe về a sắt ra a chiên vs trứng thêm miếng hành + đu đủ sống bào sợi là ra thôi e
