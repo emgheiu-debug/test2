@@ -8,4 +8,5 @@
 ;> tại lâu lâu gặp nhỏ bạn nó đòi ăn buffet chứ a cũng ko ăn nữa<br>
 ;> a ít ăn sang lại để mua đồ cần thiết ko à<br>
 ;> cái gì cũng mún thì phải có tiền chứ e<br>
-;> chắc tùy có tiền thì a mời thôi e, ko tiền thì ăn quán nào rẻ rẻ thôi e
+;> chắc tùy có tiền thì a mời thôi e, ko tiền thì ăn quán nào rẻ rẻ thôi e<br>
+;> ăn tô bún bò 40k vẫn no mà e cần gì buffet 400k thuế 8%
