@@ -7,4 +7,5 @@
 ;> a biết làm món bột chiên của người hoa nè e, bột + nước tương a mua trên sộp pe về a sắt ra a chiên vs trứng thêm miếng hành + đu đủ sống bào sợi là ra thôi e<br>
 ;> tại lâu lâu gặp nhỏ bạn nó đòi ăn buffet chứ a cũng ko ăn nữa<br>
 ;> a ít ăn sang lại để mua đồ cần thiết ko à<br>
-;> cái gì cũng mún thì phải có tiền chứ e
+;> cái gì cũng mún thì phải có tiền chứ e<br>
+;> chắc tùy có tiền thì a mời thôi e, ko tiền thì ăn quán nào rẻ rẻ thôi e
