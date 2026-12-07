@@ -16,4 +16,5 @@
 ;> a thì thích thỉnh thoảng hoặc lâu lâu ăn bên ngoài tiệm thôi<br>
 ;> bữa chủ nhật mưa hen e, chứ mấy ngày bth a thấy đâu mưa như z đâu<br>
 ;> làm a gần 10h mới mò tới nhà<br>
-;> đợt đó a mua cái nón 600+ 3 đôi vớ 200 là 800k ăn uống này kia nữa là 1.4 củ
+;> đợt đó a mua cái nón 600+ 3 đôi vớ 200 là 800k ăn uống này kia nữa là 1.4 củ<br>
+;> nón oke lắm e, vớ thì a từng mua ròi nay a mua lại thôi e
