@@ -13,4 +13,7 @@
 ;> giờ 1 tháng phải 20 triệu đổ lên mới thoải mái đc, mà 20 triệu cũng ko gọi là giàu e, khá khá thôi e<br>
 ;> 1 tháng cũng phải trên 50 củ mới ngon lành đc<br>
 ;> rủ a qua chỗ e ở nấu ăn tại nhà cũng đc, mua đồ ở quán đem về nấu ăn cũng đc e<br>
-;> a thì thích thỉnh thoảng hoặc lâu lâu ăn bên ngoài tiệm thôi
+;> a thì thích thỉnh thoảng hoặc lâu lâu ăn bên ngoài tiệm thôi<br>
+;> bữa chủ nhật mưa hen e, chứ mấy ngày bth a thấy đâu mưa như z đâu<br>
+;> làm a gần 10h mới mò tới nhà<br>
+;> đợt đó a mua cái nón 600+ 3 đôi vớ 200 là 800k ăn uống này kia nữa là 1.4 củ
