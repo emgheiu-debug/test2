@@ -12,4 +12,5 @@
 ;> ăn tô bún bò 40k vẫn no mà e cần gì buffet 400k thuế 8%<br>
 ;> giờ 1 tháng phải 20 triệu đổ lên mới thoải mái đc, mà 20 triệu cũng ko gọi là giàu e, khá khá thôi e<br>
 ;> 1 tháng cũng phải trên 50 củ mới ngon lành đc<br>
-;>
+;> rủ a qua chỗ e ở nấu ăn tại nhà cũng đc, mua đồ ở quán đem về nấu ăn cũng đc e<br>
+;> a thì thích thỉnh thoảng hoặc lâu lâu ăn bên ngoài tiệm thôi
