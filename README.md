@@ -7,4 +7,4 @@
 ;> để coi tháng sau có tiền vs đậu bằng A1 ko thì a ghé ko thì phải đợi lâu lâu<br>
 ;> tháng này a móm ròi e<br>
 ;> giờ a đi chùa van vái tứ phương + cho tiền người khổ cầu cho nghỉ chỗ này tìm job thơm hơn, nói chung miễn sau giàu dư giả có tiền<br>
-;>
+;> chỗ này a làm thì qua tết 1-2 tháng nghỉ thì đẹp
