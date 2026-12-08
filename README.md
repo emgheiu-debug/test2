@@ -15,4 +15,5 @@
 ;> kệ bần bần thôi e<br>
 ;> a giờ bùn ngủ quá e, lát a nhắn nhe e, tắm đã<br>
 ;> chúc vợ a sang năm làm ăn giàu có dư dả trả nợ nhe<br>
-;> a giờ skinecare đi ngủ
+;> a giờ skinecare đi ngủ<br>
+;> gần tết a đi hết tóc
