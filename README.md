@@ -1,4 +1,7 @@
 ;> a nhô e<br>
 ;> nhìu khi a tự thấy số mình lận đận quá ko biết khi nào mới khá đc<br>
 ;> nay a đi tập gym cũng như thường lệ thôi e<br>
-;> gần tết ngta đi tập giữ dáng quá trời e
+;> gần tết ngta đi tập giữ dáng quá trời e<br>
+;> éo biết năm sau có khá nhìu tiền gì ko chứ giờ nghèo mà nhảy việc quài thì CV cũng dơ khó xin việc e<br>
+;> làm thuê khổ z đó e<br>
+;> để coi tháng sau có tiền vs đậu bằng A1 ko thì a ghé ko thì phải đợi lâu lâu
