@@ -14,4 +14,5 @@
 ;> thu nhập 1 tháng vài chục hay đi làm se xua gì e<br>
 ;> kệ bần bần thôi e<br>
 ;> a giờ bùn ngủ quá e, lát a nhắn nhe e, tắm đã<br>
-;> chúc vợ a sang năm làm ăn giàu có dư dả trả nợ nhe
+;> chúc vợ a sang năm làm ăn giàu có dư dả trả nợ nhe<br>
+;> a giờ skinecare đi ngủ
