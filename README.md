@@ -10,4 +10,6 @@
 ;> chỗ này a làm thì qua tết 1-2 tháng nghỉ thì đẹp<br>
 ;> cơ bản thì cty cũng nghèo nên phúc lợi lương họ ko đc tốt thôi e<br>
 ;> nón đội oke lắm e đỡ nắng mặt hẳn, mà đội nón đó đội nón bảo hiểm nữa thì hơi bị quế tèo<br>
-;> kệ a cũng có giàu có nhìu tiền gì đâu e
+;> kệ a cũng có giàu có nhìu tiền gì đâu e<br>
+;> thu nhập 1 tháng vài chục hay đi làm se xua gì e<br>
+;> kệ bần bần thôi e
