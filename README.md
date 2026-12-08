@@ -16,4 +16,5 @@
 ;> a giờ bùn ngủ quá e, lát a nhắn nhe e, tắm đã<br>
 ;> chúc vợ a sang năm làm ăn giàu có dư dả trả nợ nhe<br>
 ;> a giờ skinecare đi ngủ<br>
-;> gần tết a đi hết tóc
+;> gần tết a đi hớt tóc<br>
+;> khuya ròi ngủ đi e, ngủ ngon nhe
