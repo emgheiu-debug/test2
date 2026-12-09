@@ -10,4 +10,6 @@
 ;> của e có bị đen như z hem<br>
 ;> số a làm như đi làm vô mấy chỗ ho lao ko à e<br>
 ;> a mún làm có tiền ổn định lâu dài<br>
-;> mà thôi kệ có chỗ nào tốt hơn nghỉ thôi e
+;> mà thôi kệ có chỗ nào tốt hơn nghỉ thôi e<br>
+;> để coi tháng sau a đậu bằng A1 vs cái áo a định mua có còn hàng đi thì a ghé sài gòn e, ko tiền thì mượn tiếp e<br>
+;> áo đó phải sale kìa mua mới nổi e, giá gốc mắc quá
