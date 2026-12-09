@@ -3,4 +3,7 @@
 ;> do tiền thi bằng lái + đàn đúm xong âm tiền thôi e<br>
 ;> để tí a rảnh a nhắn cho nhe e<br>
 ;> vàng đang rẻ kìa e mua để dành chục năm sau bán thì giờ mua còn mua để vài tháng bán lấy lời thì hên xui e<br>
-;> mua để tích lũy phòng thân e
+;> mua để tích lũy phòng thân e<br>
+;> e còn nợ thì ưu tiên nợ nần trước đi, vàng dư giả ròi mua e<br>
+![Uploading 1796829752567_355417292016876579_8312341677704101526_159eddac2a798a1650abb08195afe8dc.jpg…]()<br>
+;> quảng cáo thâm bẹn mà thấy ghê quá e
