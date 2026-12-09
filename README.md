@@ -9,4 +9,5 @@
 ;> quảng cáo thâm bẹn mà thấy ghê quá e<br>
 ;> của e có bị đen như z hem<br>
 ;> số a làm như đi làm vô mấy chỗ ho lao ko à e<br>
-;> a mún làm có tiền ổn định lâu dài
+;> a mún làm có tiền ổn định lâu dài<br>
+;> mà thôi kệ có chỗ nào tốt hơn nghỉ thôi e
