@@ -1,4 +1,4 @@
-<img width="1206" height="2622" alt="1796829752567_355417292016876579_8312341677704101526_159eddac2a798a1650abb08195afe8dc" src="https://github.com/user-attachments/assets/a32c477c-013f-44a0-aafa-12d37d30f7cd" />;> a nhô e<br>
+;> a nhô e<br>
 ;> tháng này chắc âm 500 - 1 triệu ròi e<br>
 ;> do tiền thi bằng lái + đàn đúm xong âm tiền thôi e<br>
 ;> để tí a rảnh a nhắn cho nhe e<br>
