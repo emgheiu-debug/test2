@@ -6,4 +6,5 @@
 ;> mua để tích lũy phòng thân e<br>
 ;> e còn nợ thì ưu tiên nợ nần trước đi, vàng dư giả ròi mua e<br>
 <img width="120" height="262" alt="1796829752567_355417292016876579_8312341677704101526_159eddac2a798a1650abb08195afe8dc" src="https://github.com/user-attachments/assets/a53af4e4-14d3-4432-9e6c-76e8bf250f8f" /><br>
-;> quảng cáo thâm bẹn mà thấy ghê quá e
+;> quảng cáo thâm bẹn mà thấy ghê quá e<br>
+;> của e có bị đen như z hem
