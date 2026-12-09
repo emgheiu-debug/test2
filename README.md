@@ -1,4 +1,6 @@
 ;> a nhô e<br>
 ;> tháng này chắc âm 500 - 1 triệu ròi e<br>
 ;> do tiền thi bằng lái + đàn đúm xong âm tiền thôi e<br>
-;> để tí a rảnh a nhắn cho nhe e
+;> để tí a rảnh a nhắn cho nhe e<br>
+;> vàng đang rẻ kìa e mua để dành chục năm sau bán thì giờ mua còn mua để vài tháng bán lấy lời thì hên xui e<br>
+;> mua để tích lũy phòng thân e
