@@ -15,4 +15,5 @@
 ;> áo đó phải sale kìa mua mới nổi e, giá gốc mắc quá<br>
 ;> tới chỗ mua mới biết đc e, nhìu khi nó sale mà ko để trên web thôi e<br>
 ;> ko cần lo đâu e, a cũng ko đến độ đổ nợ hay quá eo hêp kinh tế đâu e<br>
-;> mượn thì có khả năng trả mới mượn chứ e
+;> mượn thì có khả năng trả mới mượn chứ e<br>
+;> làm vợ a ròi, chung túi tiền vs nhau ròi thì con chêm có đen cũng đc e
