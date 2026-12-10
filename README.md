@@ -6,4 +6,4 @@
 ;> bữa a đi chơi vs bạn cũng chưa đã nữa<br>
 ;> hy vọng năm sau xuông xẻ hơn e, đổi đc việc thu nhập tốt ổn định<br>
 ;> để dành tích lũy có tiền đã e<br>
-;> 
+;> ngủ ngon nhe e
