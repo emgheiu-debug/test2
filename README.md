@@ -1,9 +1,4 @@
 ;> a nhô e<br>
-;> cơm nước gì chưa e<br>
-;> nay a có lương mà lương cũng ko có nhiu nên cũng bth e<br>
-;> a iu nay bùn ngủ quá e<br>
-;> để coi tháng sau a ghé đc hem, ko thì qua tết e<br>
-;> bữa a đi chơi vs bạn cũng chưa đã nữa<br>
-;> hy vọng năm sau xuông xẻ hơn e, đổi đc việc thu nhập tốt ổn định<br>
-;> để dành tích lũy có tiền đã e<br>
-;> ngủ ngon nhe e
+;> <img width="106" height="256" alt="1796985486565_355417292016876579_7156444930853840285_d64e50d64888fda5aa8ca3e8ae5385a1" src="https://github.com/user-attachments/assets/1356d454-8c98-4280-92eb-0dab15973955" /><br>
+;> oke ko e<br>
+;> mới mua cây treo quần áo nhìn cũng oke phếch e
