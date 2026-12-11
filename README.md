@@ -3,4 +3,5 @@
 ;> oke ko e<br>
 ;> mới mua cây treo quần áo nhìn cũng oke phếch e<br>
 ;> nãy giờ săn sale tiktok e, giấy topgia e<br>
-;> vợ a sinh lý cao sống 1 mình có cô đơn hem e
+;> vợ a sinh lý cao sống 1 mình có cô đơn hem e<br>
+;> trước tết a phải đi hớt tóc 1 lần nữa, mà sát tết thì đông quá, để xa xa ròi a hớt lun
