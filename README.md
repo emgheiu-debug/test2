@@ -4,4 +4,5 @@
 ;> giờ ăn cơm xong a toàn uống nước lọc<br>
 ;> chứ bth uống trà sau bữa cơm là bị thiếu sắt thiếu máu e<br>
 ;> mấy bữa nay a ăn cơm hơi nhìu nên hơi tăng cân nhẹ xíu, ít ăn cơm ăn đồ ăn nhìu là ốm à e dễ lắm<br>
-;> mấy nay e có nungfd hem, nữa nhìn e trần truồng thời gian đầu chắc a ngại lắm
+;> mấy nay e có nungfd hem, nữa nhìn e trần truồng thời gian đầu chắc a ngại lắm<br>
+;> a rờ con chêm của e coi có ướt hem
