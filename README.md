@@ -7,4 +7,5 @@
 ;> mấy nay e có nungfd hem, nữa nhìn e trần truồng thời gian đầu chắc a ngại lắm<br>
 ;> a rờ con chêm của e coi có ướt hem<br>
 ;> e chắc coi phim heo thường lun chứ gì e<br>
-;> ở chung thì thỉnh thoảng làm tình xíu e, để ko bị nungfds vs ức chế bí bách 
+;> ở chung thì thỉnh thoảng làm tình xíu e, để ko bị nungfds vs ức chế bí bách <br>
+;> xã nungfd vs xã stress thôi e
