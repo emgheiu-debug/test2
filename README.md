@@ -8,4 +8,5 @@
 ;> a rờ con chêm của e coi có ướt hem<br>
 ;> e chắc coi phim heo thường lun chứ gì e<br>
 ;> ở chung thì thỉnh thoảng làm tình xíu e, để ko bị nungfds vs ức chế bí bách <br>
-;> xã nungfd vs xã stress thôi e
+;> xã nungfd vs xã stress thôi e<br>
+;> ước mơ của e là đc làm tình vs a chứ gì nữa e
