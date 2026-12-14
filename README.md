@@ -15,4 +15,8 @@
 ;> làm có ăn trước đi e, ròi từ từ đổi việc cũng đc e<br>
 ;> có tiền là giải quyết đc 98 - 99 % vấn đề trong cuộc sống ròi e<br>
 ;> a giờ bùn ngủ ròi e<br>
-;> nào giờ a thấy a đi làm cũng ko có phụ giúp tiền điện nước tiền đồ ăn trong nhà lun e, có bao mẹ đi ăn buffet ăn đồ xơ xịa thôi
+;> nào giờ a thấy a đi làm cũng ko có phụ giúp tiền điện nước tiền đồ ăn trong nhà lun e, có bao mẹ đi ăn buffet ăn đồ xơ xịa thôi<br>
+;> cơ bản là nhà a nuôi a ra trường xong cho tự bơi thôi e<br>
+;> tự lo ý e<br>
+;> cũng ko hỗ trợ tiền bạc gì<br>
+;> nữa làm có tiền biểu cầm cho thì cũng khó cho lắm e, nói làm đủ ăn cho đỡ bị xin thôi e
