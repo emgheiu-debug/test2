@@ -20,4 +20,5 @@
 ;> tự lo ý e<br>
 ;> cũng ko hỗ trợ tiền bạc gì<br>
 ;> nữa làm có tiền biểu cầm cho thì cũng khó cho lắm e, nói làm đủ ăn cho đỡ bị xin thôi e<br>
-;> chắc làm 20 củ thì cho tầm 500k 1 triệu đc còn thấp quá thì khỏi cho
+;> chắc làm 20 củ thì cho tầm 500k 1 triệu đc còn thấp quá thì khỏi cho<br>
+;> thôi ngủ đi e, ngủ ngon
