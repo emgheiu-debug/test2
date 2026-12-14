@@ -1,7 +1,4 @@
 ;> a nhô e<br>
-;> a mới đi chạy bộ về nè e<br>
-;> nay a đi thuê xe chạy thi thử thấy cũng ổn<br>
-;> ở sài gòn đông đúc quá mấy đứa học chung a nó sợ lái xe<br>
-;> bạn đại học ý e<br>
-;> bùn ngủ quá vợ iu, nào e mới ngủ chung a dợ<br>
-;> a đi tắm ròi ngủ đã e, bùn ngủ quá e
+;> con e họ a có thg ghệ cỡ tuổi a miền bắc mới giờ mà bị kêu về quê ép cưới vợ ròi e<br>
+;> nhất miền bắc 2 miền trung là hơi hơi có tuổi xíu là bị ép lập gia đình, ghê quá e<br>
+;> cỡ tuổi a làm có tiền mịa gì đâu mà có gia đình e
