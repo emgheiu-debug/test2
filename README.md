@@ -19,4 +19,5 @@
 ;> cơ bản là nhà a nuôi a ra trường xong cho tự bơi thôi e<br>
 ;> tự lo ý e<br>
 ;> cũng ko hỗ trợ tiền bạc gì<br>
-;> nữa làm có tiền biểu cầm cho thì cũng khó cho lắm e, nói làm đủ ăn cho đỡ bị xin thôi e
+;> nữa làm có tiền biểu cầm cho thì cũng khó cho lắm e, nói làm đủ ăn cho đỡ bị xin thôi e<br>
+;> chắc làm 20 củ thì cho tầm 500k 1 triệu đc còn thấp quá thì khỏi cho
