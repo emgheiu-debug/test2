@@ -3,4 +3,6 @@
 ;> nhất miền bắc 2 miền trung là hơi hơi có tuổi xíu là bị ép lập gia đình, ghê quá e<br>
 ;> cỡ tuổi a làm có tiền mịa gì đâu mà có gia đình e<br>
 ;> phải có gia đình phụ giúp bồi thêm tiền kìa e<br>
-;>
+;> kể e nghe z thôi chứ cũng kệ đi e<br>
+;> như a ko vướng bận gia đình có nuôi ai đâu e<br>
+;> tự lo, làm có tiền thì tự mình ụp hết 100%, ông già a là chắc a ko cho ròi, ko có ưa ổng
