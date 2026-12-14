@@ -9,4 +9,6 @@
 ;> số a làm công ăn lương ròi e, a nghĩ z<br>
 ;> bị phụ thuộc cho nghĩ cái móm<br>
 ;> nhìu người làm chủ cũng đâu có giàu có dư giả gì đâu e, có nợ ý<br>
-;> để tháng sau a ghé a mua cái áo khoác nữa là xong e, tại áo a đang mặc hư dây kéo hết mịa ròi e
+;> để tháng sau a ghé a mua cái áo khoác nữa là xong e, tại áo a đang mặc hư dây kéo hết mịa ròi e<br>
+;> e chưa thấy mấy người làm chủ làm quật quật tới tối khuya mà người vẫn nợ ko á<br>
+;> ai hong mún giàu e, có dư giả tiêu xài thoải mái e
