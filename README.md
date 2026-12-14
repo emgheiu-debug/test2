@@ -13,4 +13,5 @@
 ;> e chưa thấy mấy người làm chủ làm quật quật tới tối khuya mà người vẫn nợ ko á<br>
 ;> ai hong mún giàu e, có dư giả tiêu xài thoải mái e<br>
 ;> làm có ăn trước đi e, ròi từ từ đổi việc cũng đc e<br>
-;> có tiền là giải quyết đc 98 - 99 % vấn đề trong cuộc sống ròi e
+;> có tiền là giải quyết đc 98 - 99 % vấn đề trong cuộc sống ròi e<br>
+;> a giờ bùn ngủ ròi e
