@@ -9,4 +9,4 @@
 ;> thỉnh thoảng nghĩ lại mình nghèo cứ thấy bùn bùn e<br>
 ;> a thấy có mấy đứa tính hay ghen tị rất là khổ, sợ người này người kia hơn mình ròi nào là ko đủ phước để hưởng số tiền lớn thì là tai họa,blabla,...<br>
 ;> đại loại là sợ ngta có tiền cái ganh tị ý e, sợ ng khác giàu hơn mình sống tốn hơn mình ý e<br>
-;> 
+;> cha mẹ nó tính sao mà đẻ ra nó tính z thấy cũng khổ, suốt ngày soi mói người khác thấy mình kém cỏi
