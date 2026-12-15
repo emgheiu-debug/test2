@@ -11,4 +11,7 @@
 ;> hổm rài a đặt đồ, ròi a đặt giùm ng khác thì cũng hoàn tiền gần 300k e<br>
 ;> nếu mà mình mua mắc thì nó mới hoàn nhìu, còn mua áp voucher giá  rẻ giá hời thì hoàn ít e<br>
 ;> nay a săn sale đc cái ly locknlock 325k tráng sứ cũng rẻ lắm e, định ko mua mà thấy rẻ quá lại chất lượng nên mua e<br>
-;> tháng này a nghèo vs âm tiền ròi e
+;> tháng này a nghèo vs âm tiền ròi e<br>
+;> tính cách con người khó thay đổi lắm e, nhất là khi có tuổi<br>
+;> a để ý á e, còn trẻ trẻ như a thì dễ sửa dễ thay đổi hơn<br>
+;> còn già thì đc 1 lúc ròi về y như cũ e
