@@ -23,4 +23,6 @@
 ;> con giò heo mặt mày nó tăm tối già khằn đầu xoăn nên số nó khổ e<br>
 ;> con bạn mập mập của a số hưởng nó đc ghệ giới thiệu việc cho làm, 1 ngày muốn làm giờ nào làm miễn xong việc, làm ko bị ai dí deadline hối hay làm phiền cuối tháng nhận lương đều đều dù éo làm con mịa gì nhìu<br>
 ;> đợt a nghỉ 1 ngày gì đó xin phỏng vấn cty khác ghé nó chơi thấy nó làm mà đéo ai nhắn gì nó lun cứ thế hết 1 ngày<br>
-;> mà nó thì làm thì chậm làm lặt vặt thôi e, chứ cũng chả làm gì nhìu
+;> mà nó thì làm thì chậm làm lặt vặt thôi e, chứ cũng chả làm gì nhìu<br>
+;> làm thì ở ghép 3 đứa tính lun ghệ nó phụ tiền trọ nữa mỗi đứa 2 triệu căn chung cư bcons 2 phòng ngủ, phòng 6 củ mỗi năm tăng 500k e<br>
+;> nó làm thì tàn tàn nhận lương tháng chill chill đi chơi, bồ thì phụ tiền vô ko tính toán tiền bạc, đợt đi chung vs nó, nó mua áo cho thg ghệ nó 600k lun
