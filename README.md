@@ -6,4 +6,7 @@
 ;> a thấy ở dưới họ làm tháng 5-6 triệu có khi OT tăng ca gì đó thì 8-9 triệu e, lương kiểu bình bình xem xem nhau<br>
 ;> còn ở sài gòn ko ổn định nhưng mà có khả năng thu nhập cao mức sống tốt<br>
 ;> sài gòn thì lương người cao người thấp, còn dưới quê thì loanh quanh 6 củ e<br>
-;> thỉnh thoảng nghĩ lại mình nghèo cứ thấy bùn bùn e
+;> thỉnh thoảng nghĩ lại mình nghèo cứ thấy bùn bùn e<br>
+;> a thấy có mấy đứa tính hay ghen tị rất là khổ, sợ người này người kia hơn mình ròi nào là ko đủ phước để hưởng số tiền lớn thì là tai họa,blabla,...<br>
+;> đại loại là sợ ngta có tiền cái ganh tị ý e, sợ ng khác giàu hơn mình sống tốn hơn mình ý e<br>
+;> 
