@@ -11,4 +11,5 @@
 ;> đại loại là sợ ngta có tiền cái ganh tị ý e, sợ ng khác giàu hơn mình sống tốn hơn mình ý e<br>
 ;> cha mẹ nó tính sao mà đẻ ra nó tính z thấy cũng khổ, suốt ngày soi mói người khác thấy mình kém cỏi<br>
 ;> có bà con của e bà ngoại a lấy chồng giàu có 2 lớp chồng ròi ông chồng kinh doanh sao mà chạy mẹcserdes ròi có mấy căn nhà vài tầng lầu tại sài gòn, nào là bình chánh, củ chi, quận 7 ròi ngta cho con ngta nhỏ con gái nhà vùng ven 5 tầng, kinh doanh nhà trọ nữa e<br>
-;> mới đầu nghe có chút ganh tị mà phước ai nấy hưởng thôi e, giờ thấy cũng bth
+;> mới đầu nghe có chút ganh tị mà phước ai nấy hưởng thôi e, giờ thấy cũng bth<br>
+;> mà bà đó tầm hơn 40 50 gì à e, ngta cũng đẹp nảy nở xưa đc cha mẹ cho học ở sài gòn quen sao lấy đc chồng giàu, chồng giàu mà ngta cũng biết điều vs bên vợ cho tiền ròi rủ rê bên vợ tới nhà ăn chơi nữa
