@@ -5,4 +5,5 @@
 ;> a thấy ngta làm công nhân còn ổn định học làm ở doanh nghiệp sài gòn e, hơn 40 còn đi làm bảo hiểm đầy đủ<br>
 ;> a thấy ở dưới họ làm tháng 5-6 triệu có khi OT tăng ca gì đó thì 8-9 triệu e, lương kiểu bình bình xem xem nhau<br>
 ;> còn ở sài gòn ko ổn định nhưng mà có khả năng thu nhập cao mức sống tốt<br>
-;> sài gòn thì lương người cao người thấp, còn dưới quê thì loanh quang 6 cũ e
+;> sài gòn thì lương người cao người thấp, còn dưới quê thì loanh quanh 6 củ e<br>
+;> 
