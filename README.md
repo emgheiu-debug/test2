@@ -13,4 +13,8 @@
 ;> có bà con của e bà ngoại a lấy chồng giàu có 2 lớp chồng ròi ông chồng kinh doanh sao mà chạy mẹcserdes ròi có mấy căn nhà vài tầng lầu tại sài gòn, nào là bình chánh, củ chi, quận 7 ròi ngta cho con ngta nhỏ con gái nhà vùng ven 5 tầng, kinh doanh nhà trọ nữa e<br>
 ;> mới đầu nghe có chút ganh tị mà phước ai nấy hưởng thôi e, giờ thấy cũng bth<br>
 ;> mà bà đó tầm hơn 40 50 gì à e, ngta cũng đẹp nảy nở xưa đc cha mẹ cho học ở sài gòn quen sao lấy đc chồng giàu, chồng giàu mà ngta cũng biết điều vs bên vợ cho tiền ròi rủ rê bên vợ tới nhà ăn chơi nữa<br>
-;> còn mình mua 1 căn nhà đã khó ròi e
+;> còn mình mua 1 căn nhà đã khó ròi e<br>
+;> bà nhìn trẻ vs lại có tuổi mà nhìn tròn trịa đầy đặn xinh đẹp lắm nhe e mặt sáng láng, lông mày lá liễu đồ<br>
+;> mặt cũng xem xem diễn viên phim phillipin á e<br>
+;> tướng ngta cũng sang<br>
+;> 
