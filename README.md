@@ -19,4 +19,8 @@
 ;> tướng ngta cũng sang<br>
 ;> 1 số người a thấy cỡ tuổi đó là mặt mày tăm tối vs lại già ý e, số ngta khổ<br>
 ;> e thì số e lấy chồng nghèo =))), hên cho e là chỉ nghèo thôi chứ ko già =)))<br>
-;> vừa nghèo vừa già mới mệt e chưa làm ăn đc qq gì đã lụng bại
+;> vừa nghèo vừa già mới mệt e chưa làm ăn đc qq gì đã lụng bại<br>
+;> con giò heo mặt mày nó tăm tối già khằn đầu xoăn nên số nó khổ e<br>
+;> con bạn mập mập của a số hưởng nó đc ghệ giới thiệu việc cho làm, 1 ngày muốn làm giờ nào làm miễn xong việc, làm ko bị ai dí deadline hối hay làm phiền cuối tháng nhận lương đều đều dù éo làm con mịa gì nhìu<br>
+;> đợt a nghỉ 1 ngày gì đó xin phỏng vấn cty khác ghé nó chơi thấy nó làm mà đéo ai nhắn gì nó lun cứ thế hết 1 ngày<br>
+;> mà nó thì làm thì chậm làm lặt vặt thôi e, chứ cũng chả làm gì nhìu
