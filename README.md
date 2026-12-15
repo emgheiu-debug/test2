@@ -14,4 +14,5 @@
 ;> tháng này a nghèo vs âm tiền ròi e<br>
 ;> tính cách con người khó thay đổi lắm e, nhất là khi có tuổi<br>
 ;> a để ý á e, còn trẻ trẻ như a thì dễ sửa dễ thay đổi hơn<br>
-;> còn già thì đc 1 lúc ròi về y như cũ e
+;> còn già thì đc 1 lúc ròi về y như cũ e<br>
+;> ngủ đi vợ iu, a bùn ngủ ròi e
