@@ -26,4 +26,6 @@
 ;> mà nó thì làm thì chậm làm lặt vặt thôi e, chứ cũng chả làm gì nhìu<br>
 ;> làm thì ở ghép 3 đứa tính lun ghệ nó phụ tiền trọ nữa mỗi đứa 2 triệu căn chung cư bcons 2 phòng ngủ, phòng 6 củ mỗi năm tăng 500k e<br>
 ;> nó làm thì tàn tàn nhận lương tháng chill chill đi chơi, bồ thì phụ tiền vô ko tính toán tiền bạc, đợt đi chung vs nó, nó mua áo cho thg ghệ nó 600k lun<br>
-;> lâu lâu hết tiền thì nó cũng stresss
+;> lâu lâu hết tiền thì nó cũng stress<br>
+;> hổm rài a đặt đồ, ròi a đặt giùm ng khác thì cũng hoàn tiền gần 300k e<br>
+;> nếu mà mình mua mắc thì nó mới hoàn nhìu, còn mua áp voucher giá  rẻ giá hời thì hoàn ít e
