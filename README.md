@@ -17,4 +17,4 @@
 ;> bà nhìn trẻ vs lại có tuổi mà nhìn tròn trịa đầy đặn xinh đẹp lắm nhe e mặt sáng láng, lông mày lá liễu đồ<br>
 ;> mặt cũng xem xem diễn viên phim phillipin á e<br>
 ;> tướng ngta cũng sang<br>
-;> 
+;> 1 số người a thấy cỡ tuổi đó là mặt mày tăm tối vs lại già ý e, số ngta khổ
