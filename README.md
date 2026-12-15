@@ -18,4 +18,5 @@
 ;> mặt cũng xem xem diễn viên phim phillipin á e<br>
 ;> tướng ngta cũng sang<br>
 ;> 1 số người a thấy cỡ tuổi đó là mặt mày tăm tối vs lại già ý e, số ngta khổ<br>
-;> e thì số e lấy chồng nghèo =)))
+;> e thì số e lấy chồng nghèo =))), hên cho e là chỉ nghèo thôi chứ ko già =)))<br>
+;> vừa nghèo vừa già mới mệt e chưa làm ăn đc qq gì đã lụng bại
