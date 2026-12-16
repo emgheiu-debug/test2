@@ -6,4 +6,6 @@
 ;> nay a bị cảm mới uống thuốc chắc xíu bùn ngủ lắm e<br>
 ;> con bạn mập mập của a thì nó làm vs thg ghệ nó cũng tầm hơn 2 năm á e<br>
 ;> công việc của nó thì làm lặt vặt nói chung cũng bth e<br>
-;> éo áp lực công việc hay deadline dí, nó sợ làm chill chill quá sợ bị ngta đuổi thôi e, sợ bị thay thế
+;> éo áp lực công việc hay deadline dí, nó sợ làm chill chill quá sợ bị ngta đuổi thôi e, sợ bị thay thế<br>
+;> nó chỉ sợ mỗi cái là cty tuyền người mới làm cho nó bớt việc ròi thay thế vị trí của nó thôi e<br>
+;> gặp cty khác làm chill chill là ngta cho nghỉ ròi e
