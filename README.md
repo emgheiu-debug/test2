@@ -2,4 +2,7 @@
 ;> mé xài iphone 17 pro nóng quá sạc pin ko có vô e<br>
 ;> phải để nó nguội mát mát kìa sạc mới vô<br>
 ;> nói chung xài vài tháng thì a thấy ngon nhỉn hơn mấy dòng android a xài<br>
-;> xài vài năm dư giả tiền bạc thì mua đời mới xài tiếp ko thì tiếp tục xài cái hiện tại thôi e
+;> xài vài năm dư giả tiền bạc thì mua đời mới xài tiếp ko thì tiếp tục xài cái hiện tại thôi e<br>
+;> nay a bị cảm mới uống thuốc chắc xíu bùn ngủ lắm e<br>
+;> con bạn mập mập của a thì nó làm vs thg ghệ nó cũng tầm hơn 2 năm á e<br>
+;>
