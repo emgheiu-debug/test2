@@ -8,4 +8,6 @@
 ;> công việc của nó thì làm lặt vặt nói chung cũng bth e<br>
 ;> éo áp lực công việc hay deadline dí, nó sợ làm chill chill quá sợ bị ngta đuổi thôi e, sợ bị thay thế<br>
 ;> nó chỉ sợ mỗi cái là cty tuyền người mới làm cho nó bớt việc ròi thay thế vị trí của nó thôi e<br>
-;> gặp cty khác làm chill chill là ngta cho nghỉ ròi e
+;> gặp cty khác làm chill chill là ngta cho nghỉ ròi e<br>
+;> số nhàn ko biết có nhàn cả đời ko thì a ko rõ<br>
+;>
