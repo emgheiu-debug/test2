@@ -5,4 +5,5 @@
 ;> xài vài năm dư giả tiền bạc thì mua đời mới xài tiếp ko thì tiếp tục xài cái hiện tại thôi e<br>
 ;> nay a bị cảm mới uống thuốc chắc xíu bùn ngủ lắm e<br>
 ;> con bạn mập mập của a thì nó làm vs thg ghệ nó cũng tầm hơn 2 năm á e<br>
-;>
+;> công việc của nó thì làm lặt vặt nói chung cũng bth e<br>
+;> éo áp lực công việc hay deadline dí, nó sợ làm chill chill quá sợ bị ngta đuổi thôi e, sợ bị thay thế
