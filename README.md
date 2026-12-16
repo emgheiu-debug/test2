@@ -17,4 +17,5 @@
 ;> sửa rửa mặt centaphil trên tiktok bán mắc e<br>
 ;> nó bịp ghê lấy chai bự chụp hình tên sản phẩm thì ko có dung tích bao nhiu ml, trên hình thì để dung tích =)))<br>
 ;> bán chai nhỏ mà để hình chai bự e quá bịp<br>
-;> ở ngoài tiệm thuốc tây mua rẻ rề e, nào rẻ hơn ngoài tiệm thuốc tây thì a mua
+;> ở ngoài tiệm thuốc tây mua rẻ rề e, nào rẻ hơn ngoài tiệm thuốc tây thì a mua<br>
+;> a iu ngủ nhen e, ngủ ngon e
