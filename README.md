@@ -10,4 +10,5 @@
 ;> nó chỉ sợ mỗi cái là cty tuyền người mới làm cho nó bớt việc ròi thay thế vị trí của nó thôi e<br>
 ;> gặp cty khác làm chill chill là ngta cho nghỉ ròi e<br>
 ;> số nhàn ko biết có nhàn cả đời ko thì a ko rõ<br>
+;> đợt nó đi chơi nó nấu cơm cho ghệ ăn trước ròi mới đi đó e, ko thg nó thức dậy lại hỏi ăn gì<br>
 ;>
