@@ -12,4 +12,5 @@
 ;> số nhàn ko biết có nhàn cả đời ko thì a ko rõ<br>
 ;> đợt nó đi chơi nó nấu cơm cho ghệ ăn trước ròi mới đi đó e, ko thg nó thức dậy lại hỏi ăn gì<br>
 ;> nó thì khác a ngại thay đổi công việc lắm, làm đc là làm lun<br>
-;> e nửa làm vợ a ròi mình cùng nhau lo kinh tế gia đình nhe e
+;> e nửa làm vợ a ròi mình cùng nhau lo kinh tế gia đình nhe e<br>
+;> có tiền là giải quyết 98% vấn đề trong cuộc sống ròi e
