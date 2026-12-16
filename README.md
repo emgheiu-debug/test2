@@ -13,4 +13,8 @@
 ;> đợt nó đi chơi nó nấu cơm cho ghệ ăn trước ròi mới đi đó e, ko thg nó thức dậy lại hỏi ăn gì<br>
 ;> nó thì khác a ngại thay đổi công việc lắm, làm đc là làm lun<br>
 ;> e nửa làm vợ a ròi mình cùng nhau lo kinh tế gia đình nhe e<br>
-;> có tiền là giải quyết 98% vấn đề trong cuộc sống ròi e
+;> có tiền là giải quyết 98% vấn đề trong cuộc sống ròi e<br>
+;> sửa rửa mặt centaphil trên tiktok bán mắc e<br>
+;> nó bịp ghê lấy chai bự chụp hình tên sản phẩm thì ko có dung tích bao nhiu ml, trên hình thì để dung tích =)))<br>
+;> bán chai nhỏ mà để hình chai bự e quá bịp<br>
+;> ở ngoài tiệm thuốc tây mua rẻ rề e, nào rẻ hơn ngoài tiệm thuốc tây thì a mua
