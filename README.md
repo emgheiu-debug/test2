@@ -6,3 +6,4 @@
 ;> a đâu có biết nêm gì đâu e, sáng thì a thường dậy sát giờ làm vô ko bị trễ xong đi làm lun, chả ăn sáng ăn ơ gì cả<br>
 ;> thì mua đồ ăn ngoài thì mua thêm phần cho e nữa chứ<br>
 ;> mà ở chung 2 đứa ko biết nấu ăn thì ai nấu e<br>
+;> bất quá làm có tiền nuôi shipper thôi e
