@@ -18,4 +18,5 @@
 ;> nay chạy ngoài đường nhìu người bụi bặm ko à e, ngoài đường bụi lắm e, e thử chạy nhìu đi ròi lấy khăn giấy lau thử đen thui bụi ko<br>
 ;> kệ có chủ nhật này mới z thôi e<br>
 ;> a tắm đã nhắn sau e<br>
-;> gần tết cái a đi hớt tóc
+;> gần tết cái a đi hớt tóc<br>
+;> nửa ở chung a mặc 1 lớp quần thôi e, khỏi mặc quần lót để dễ làm tình e
