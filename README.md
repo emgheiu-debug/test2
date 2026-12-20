@@ -17,4 +17,5 @@
 ;> phải có job làm 5 ngày thu nhập tốt phúc lợi cao thì a làm đến khi bị đuổi thì thôi e<br>
 ;> nay chạy ngoài đường nhìu người bụi bặm ko à e, ngoài đường bụi lắm e, e thử chạy nhìu đi ròi lấy khăn giấy lau thử đen thui bụi ko<br>
 ;> kệ có chủ nhật này mới z thôi e<br>
-;> a tắm đã nhắn sau e
+;> a tắm đã nhắn sau e<br>
+;> gần tết cái a đi hớt tóc
