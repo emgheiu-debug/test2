@@ -1,4 +1,8 @@
 ;> a nhô e<br>
-;> <img width="1920" height="2560" alt="1797769930557_355417292016876579_8312341677704101526_18b3784e9c8cf108e5a0fbda70a19578" src="https://github.com/user-attachments/assets/99ee795d-1d2a-407c-90f8-be0e292f3a97" />
-<img width="1920" height="2560" alt="1797769930557_355417292016876579_8312341677704101526_18b3784e9c8cf108e5a0fbda70a19578" src="https://github.com/user-attachments/assets/492b7f3f-7214-4f92-afed-decb785d112c" /><BR>
-;> đẹp hem e
+;> <img width="256" height="192" alt="1797769930578_355417292016876579_8312341677704101526_1dcf5c8c989a162776a0b9f2afb21696" src="https://github.com/user-attachments/assets/22385629-2f70-43f9-b92d-9558f92e8c62" />
+<img width="192" height="256" alt="1797769930557_355417292016876579_8312341677704101526_18b3784e9c8cf108e5a0fbda70a19578" src="https://github.com/user-attachments/assets/492b7f3f-7214-4f92-afed-decb785d112c" /><BR>
+;> đẹp hem e<br>
+<img width="192" height="256" alt="1797770261466_355417292016876579_8312341677704101526_ca624fb3f08ba69d8e9399c8cb42dd1c" src="https://github.com/user-attachments/assets/3be266f7-5254-4feb-b807-4e814abd76d0" /><br>
+;> màu be hết size S ròi e<br>
+<img width="192" height="256" alt="1797770261488_355417292016876579_8312341677704101526_ad8b1af228686257ed4ceacde8fbc06f" src="https://github.com/user-attachments/assets/45e9af9c-e214-4267-a691-17e3e8722c67" /><br>
+;> con này săn ở top gia dễ thương chưa e, cũng mềm êm mà mỗi tội màu trắng hơi dơ
