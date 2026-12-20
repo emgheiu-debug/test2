@@ -5,4 +5,5 @@
 <img width="192" height="256" alt="1797770261466_355417292016876579_8312341677704101526_ca624fb3f08ba69d8e9399c8cb42dd1c" src="https://github.com/user-attachments/assets/3be266f7-5254-4feb-b807-4e814abd76d0" /><br>
 ;> màu be hết size S ròi e<br>
 <img width="192" height="256" alt="1797770261488_355417292016876579_8312341677704101526_ad8b1af228686257ed4ceacde8fbc06f" src="https://github.com/user-attachments/assets/45e9af9c-e214-4267-a691-17e3e8722c67" /><br>
-;> con này săn ở top gia dễ thương chưa e, cũng mềm êm mà mỗi tội màu trắng hơi dơ
+;> con này săn ở top gia dễ thương chưa e, cũng mềm êm mà mỗi tội màu trắng hơi dơ<br>
+;> chụp dưới đèn thì màu nó z thôi chứ áo oke lắm e
