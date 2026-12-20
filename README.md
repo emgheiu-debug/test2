@@ -14,4 +14,5 @@
 ;> cái áo đó a mua có 600k thôi e<br>
 ;> nay chủ nhật tốn gần 1 củ <br>
 ;> đi làm z chứ ko tốn tiền như bữa nghĩ e, mà làm nhìu thì mệt lương lại ko bao nhiu<br>
-;> phải có job làm 5 ngày thu nhập tốt phúc lợi cao thì a làm đến khi bị đuổi thì thôi e
+;> phải có job làm 5 ngày thu nhập tốt phúc lợi cao thì a làm đến khi bị đuổi thì thôi e<br>
+;> nay chạy ngoài đường nhìu người bụi bặm ko à e, ngoài đường bụi lắm e, e thử chạy nhìu đi ròi lấy khăn giấy lau thử đen thui bụi ko
