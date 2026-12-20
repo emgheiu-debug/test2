@@ -7,4 +7,6 @@
 <img width="192" height="256" alt="1797770261488_355417292016876579_8312341677704101526_ad8b1af228686257ed4ceacde8fbc06f" src="https://github.com/user-attachments/assets/45e9af9c-e214-4267-a691-17e3e8722c67" /><br>
 ;> con này săn ở top gia dễ thương chưa e, cũng mềm êm mà mỗi tội màu trắng hơi dơ<br>
 ;> chụp dưới đèn thì màu nó z thôi chứ áo oke lắm e<br>
-;> chê a là khỏi cho làm tình =)))
+;> chê a là khỏi cho làm tình =)))<br>
+;> mua đồ tết có mấy món lặt vặt z hết ròi đó e<br>
+;> sang năm món nào oke thì mua nữa ko thì thôi
