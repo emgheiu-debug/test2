@@ -9,4 +9,6 @@
 ;> chụp dưới đèn thì màu nó z thôi chứ áo oke lắm e<br>
 ;> chê a là khỏi cho làm tình =)))<br>
 ;> mua đồ tết có mấy món lặt vặt z hết ròi đó e<br>
-;> sang năm món nào oke thì mua nữa ko thì thôi
+;> sang năm món nào oke thì mua nữa ko thì thôi<br>
+;> cơ bản cũng chả đi đâu mà mua đồ xịn trong khi lương thì thấp thì quá phí tiền<br>
+;> cái áo đó a mua có 600k thôi e
