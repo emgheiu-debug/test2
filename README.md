@@ -11,4 +11,7 @@
 ;> mua đồ tết có mấy món lặt vặt z hết ròi đó e<br>
 ;> sang năm món nào oke thì mua nữa ko thì thôi<br>
 ;> cơ bản cũng chả đi đâu mà mua đồ xịn trong khi lương thì thấp thì quá phí tiền<br>
-;> cái áo đó a mua có 600k thôi e
+;> cái áo đó a mua có 600k thôi e<br>
+;> nay chủ nhật tốn gần 1 củ <br>
+;> đi làm z chứ ko tốn tiền như bữa nghĩ e, mà làm nhìu thì mệt lương lại ko bao nhiu<br>
+;> phải có job làm 5 ngày thu nhập tốt phúc lợi cao thì a làm đến khi bị đuổi thì thôi e
