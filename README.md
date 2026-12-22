@@ -4,4 +4,5 @@
 ;> tháng này tháng sau âm tiền lun e<br>
 ;> cứ đi chùa xin đổi việc quài ko đc e<br>
 ;> áo mặc vô đẹp nhe e, chồng e đc cái ngon thôi chứ méo có tiền<br>
-;> a giờ đi tắm đã
+;> a giờ đi tắm đã<br>
+;> giờ nghèo quá làm ko đủ tiêu xài e, sống phải trùm sò cân đo đông đếm từng ngàn cắc bạc kìa ròi quanh năm núp trong phòng ko đi chơi kìa 1 năm dư đc ít chục triệu e
