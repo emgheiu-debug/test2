@@ -1,2 +1,3 @@
 ;> a nhô e<br>
-;> 
+;> <img width="192" height="256" alt="1797948966293_355417292016876579_8312341677704101526_a820ff8760ac828426f1de98e98badb9" src="https://github.com/user-attachments/assets/9680572f-f322-490c-92d2-392e9f58abd0" /><br>
+;> a mua giá 590k tại web mã thành viên e
