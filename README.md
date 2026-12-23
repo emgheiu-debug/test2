@@ -24,4 +24,7 @@
 ;> gái dưới quê thì quen bồ ko bào tiền như gái học ở thành phố<br>
 ;> có mấy thg ảo tưởng quen ghệ xong đc ghệ lo nữa =))), chắc 1000 con đc 1 con<br>
 ;> kiểu như nó nghĩ quen ghệ là ko tốn tiền ý e<br>
-;> thành ra gần nhà a nhìu thg hơn 30 ròi thèm có vợ nhưng chưa có ghệ
+;> thành ra gần nhà a nhìu thg hơn 30 ròi thèm có vợ nhưng chưa có ghệ<br>
+;> kiểu làm tiền ít ròi cái cũng keo kiệt trùm sò để có tiền mua này mua cái kia ý e<br>
+;> kể ra cũng giống a, mà a ko có ăn nhậu <br>
+;> mấy thg dưới quê nhậu dữ lắm e, 30 ngày nhậu đủ 30 ngày, hô ko có tiền chứ tiền ăn nhậu là phải có
