@@ -27,4 +27,5 @@
 ;> thành ra gần nhà a nhìu thg hơn 30 ròi thèm có vợ nhưng chưa có ghệ<br>
 ;> kiểu làm tiền ít ròi cái cũng keo kiệt trùm sò để có tiền mua này mua cái kia ý e<br>
 ;> kể ra cũng giống a, mà a ko có ăn nhậu <br>
-;> mấy thg dưới quê nhậu dữ lắm e, 30 ngày nhậu đủ 30 ngày, hô ko có tiền chứ tiền ăn nhậu là phải có
+;> mấy thg dưới quê nhậu dữ lắm e, 30 ngày nhậu đủ 30 ngày, hô ko có tiền chứ tiền ăn nhậu là phải có<br>
+;> nghe a kể dưới quê a z e nổi da gà liền
