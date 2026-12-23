@@ -10,4 +10,5 @@
 ;> kiểu giựt lun á e<br>
 ;> kiểu z là nó lưu hồ sơ nợ xấu ròi ko có vay tiền ở đâu đc hết e<br>
 ;> nữa già bệnh tật ko có tiền thì quay youtube lên mạng xin tiền e, kiểu như vay ko ai cho nữa<br>
-;> con nó còn chưa học xong còn vay tiền tiếp thôi e
+;> con nó còn chưa học xong còn vay tiền tiếp thôi e<br>
+;> chồng e chả có tật xấu gì ngoài lười vs hay la cà quá xá, ăn xài cả e
