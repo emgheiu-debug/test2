@@ -5,4 +5,6 @@
 ;> a giờ éo biết làm sao để thoát nghèo nữa e<br>
 ;> a thì a ước nghỉ việc hiện tại để làm việc khác thu nhập tốt hơn<br>
 ;> tiền ít quá bị xì trét e, áp lực tiền bạc<br>
-;> cty nào lương thấp là chắc chắn a phải nghĩ ròi e
+;> cty nào lương thấp là chắc chắn a phải nghĩ ròi e<br>
+;> con già a ghét nó mắc nợ chắc có mấy ngày bị ngta đe dọa ròi thôi á e<br>
+;> kiểu giựt lun á e
