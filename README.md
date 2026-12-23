@@ -13,4 +13,5 @@
 ;> con nó còn chưa học xong còn vay tiền tiếp thôi e<br>
 ;> chồng e chả có tật xấu gì ngoài lười vs hay la cà quá xá, ăn xài cả e<br>
 ;> cơ bản thì lương cũng chả bao nhiu xài chưa hết tháng hết mịa lương, xong mượn tiền, tháng sau chắc bóp trùm sò lại, sống z a thấy khổ á e, suốt ngày thiếu trước hụt sau<br>
-;> nghèo mà phải keo kiệt trùm sò thôi e, mới có dư, a thấy mấy người dưới quê làm lương thấp nhịn ăn nhịn mặc quanh năm ở nhà, nhìu năm trời cái họ dư cũng khá khá dù lương rất thấp
+;> nghèo mà phải keo kiệt trùm sò thôi e, mới có dư, a thấy mấy người dưới quê làm lương thấp nhịn ăn nhịn mặc quanh năm ở nhà, nhìu năm trời cái họ dư cũng khá khá dù lương rất thấp<br>
+;> ở quê thì mức sống thấp e, ròi có thể ăn bám người này người kia để có dư nữa tại có nhà ở đó mà, ở chung cha mẹ thì ăn bám cha mẹ
