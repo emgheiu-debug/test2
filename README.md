@@ -4,4 +4,5 @@
 ;> nấu thì nó nhanh hơn e, mà a làm thử ngâm coi sao<br>
 ;> a giờ éo biết làm sao để thoát nghèo nữa e<br>
 ;> a thì a ước nghỉ việc hiện tại để làm việc khác thu nhập tốt hơn<br>
-;> tiền ít quá bị xì trét e, áp lực tiền bạc
+;> tiền ít quá bị xì trét e, áp lực tiền bạc<br>
+;> cty nào lương thấp là chắc chắn a phải nghĩ ròi e
