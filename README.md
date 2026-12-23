@@ -15,4 +15,5 @@
 ;> cơ bản thì lương cũng chả bao nhiu xài chưa hết tháng hết mịa lương, xong mượn tiền, tháng sau chắc bóp trùm sò lại, sống z a thấy khổ á e, suốt ngày thiếu trước hụt sau<br>
 ;> nghèo mà phải keo kiệt trùm sò thôi e, mới có dư, a thấy mấy người dưới quê làm lương thấp nhịn ăn nhịn mặc quanh năm ở nhà, nhìu năm trời cái họ dư cũng khá khá dù lương rất thấp<br>
 ;> ở quê thì mức sống thấp e, ròi có thể ăn bám người này người kia để có dư nữa tại có nhà ở đó mà, ở chung cha mẹ thì ăn bám cha mẹ, nấu 1 món ăn cả ngày, ăn lại đồ cũ hâm lại gì đó e, ít ăn ngoài<br>
-;> a nhìn z chứ a để ý lắm e
+;> a nhìn z chứ a để ý lắm e<br>
+;> a cứ thắc mắc là tại sao ngta lại có những thứ đó trong khi thu nhập của ngta thì thấp, thường thì lương ở dưới quê tầm 5-6 cũ gì đó, lương công nhân còn tăng ca gì thì 7-9 củ tầm đó e
