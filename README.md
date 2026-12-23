@@ -21,7 +21,7 @@
 ;> kiểu họ đi làm ko có đầu tư tiền học cho con nhìu ý e, có đầu tư mà họ đầu tư ít à<br>
 ;> a thì a sống ở khu hơi tiến bộ chút nên đc cho lên sài gòn học<br>
 ;> đầu tư cho con lên học sài gòn thì hên xui mới làm ra tiền nhìu, còn hầu như xui là làm ko đủ xài alô về xin tiền gia đình nữa, như thg e họ con ông cậu a z<br>
-;> gái dưới quê thì quen bồ ko bào tiền như học ở gái thành phố<br>
+;> gái dưới quê thì quen bồ ko bào tiền như gái học ở thành phố<br>
 ;> có mấy thg ảo tưởng quen ghệ xong đc ghệ lo nữa =))), chắc 1000 con đc 1 con<br>
 ;> kiểu như nó nghĩ quen ghệ là ko tốn tiền ý e<br>
 ;> thành ra gần nhà a nhìu thg hơn 30 ròi thèm có vợ nhưng chưa có ghệ
