@@ -18,4 +18,5 @@
 ;> a nhìn z chứ a để ý lắm e<br>
 ;> a cứ thắc mắc là tại sao ngta lại có những thứ đó trong khi thu nhập của ngta thì thấp, thường thì lương ở dưới quê tầm 5-6 cũ gì đó, lương công nhân còn tăng ca gì thì 7-9 củ tầm đó e<br>
 ;> dưới quê a thấy nhìu người họ cho con họ học đh tỉnh dưới quê thôi, cũng ko có bơm tiền cho con học thêm học bớt đâu e, nói chung là con học tới đâu lo tới đó<br>
-;> kiểu họ đi làm ko có đầu tư tiền học cho con nhìu ý e, có đầu tư mà họ đầu tư ít à
+;> kiểu họ đi làm ko có đầu tư tiền học cho con nhìu ý e, có đầu tư mà họ đầu tư ít à<br>
+;> a thì a sống ở khu hơi tiến bộ chút nên đc cho lên sài gòn học
