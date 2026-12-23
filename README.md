@@ -8,4 +8,5 @@
 ;> cty nào lương thấp là chắc chắn a phải nghĩ ròi e<br>
 ;> con già a ghét nó mắc nợ chắc có mấy ngày bị ngta đe dọa ròi thôi á e<br>
 ;> kiểu giựt lun á e<br>
-;> kiểu z là nó lưu hồ sơ nợ xấu ròi ko có vay tiền ở đâu đc hết e
+;> kiểu z là nó lưu hồ sơ nợ xấu ròi ko có vay tiền ở đâu đc hết e<br>
+;> nữa già bệnh tật ko có tiền thì quay youtube lên mạng xin tiền e, kiểu như vay ko ai cho nữa
