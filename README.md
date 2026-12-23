@@ -16,4 +16,6 @@
 ;> nghèo mà phải keo kiệt trùm sò thôi e, mới có dư, a thấy mấy người dưới quê làm lương thấp nhịn ăn nhịn mặc quanh năm ở nhà, nhìu năm trời cái họ dư cũng khá khá dù lương rất thấp<br>
 ;> ở quê thì mức sống thấp e, ròi có thể ăn bám người này người kia để có dư nữa tại có nhà ở đó mà, ở chung cha mẹ thì ăn bám cha mẹ, nấu 1 món ăn cả ngày, ăn lại đồ cũ hâm lại gì đó e, ít ăn ngoài<br>
 ;> a nhìn z chứ a để ý lắm e<br>
-;> a cứ thắc mắc là tại sao ngta lại có những thứ đó trong khi thu nhập của ngta thì thấp, thường thì lương ở dưới quê tầm 5-6 cũ gì đó, lương công nhân còn tăng ca gì thì 7-9 củ tầm đó e
+;> a cứ thắc mắc là tại sao ngta lại có những thứ đó trong khi thu nhập của ngta thì thấp, thường thì lương ở dưới quê tầm 5-6 cũ gì đó, lương công nhân còn tăng ca gì thì 7-9 củ tầm đó e<br>
+;> dưới quê a thấy nhìu người họ cho con họ học đh tỉnh dưới quê thôi, cũng ko có bơm tiền cho con học thêm học bớt đâu e, nói chung là con học tới đâu lo tới đó<br>
+;> kiểu họ đi làm ko có đầu tư tiền học cho con nhìu ý e, có đầu tư mà họ đầu tư ít à
