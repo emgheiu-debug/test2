@@ -3,4 +3,5 @@
 ;> a mới làm syrup chanh vàng, để coi tuần sau uống có bị đắng hong đã e<br>
 ;> nấu thì nó nhanh hơn e, mà a làm thử ngâm coi sao<br>
 ;> a giờ éo biết làm sao để thoát nghèo nữa e<br>
-;> a thì a ước nghỉ việc hiện tại để làm việc khác thu nhập tốt hơn
+;> a thì a ước nghỉ việc hiện tại để làm việc khác thu nhập tốt hơn<br>
+;> tiền ít quá bị xì trét e, áp lực tiền bạc
