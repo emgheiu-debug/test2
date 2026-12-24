@@ -1,4 +1,7 @@
 ;> bùn ngủ quá e<br>
 ;> chúc vợ noel vui vẻ nhe e<br>
 ;> nữa ở chung e nấu ăn a phụ e mà, kiểu gì a cũng phụ e mà<br>
-;> e mún làm tình tắt đèn hay mở đèn e
+;> e mún làm tình tắt đèn hay mở đèn e<br>
+;> đồ a mặc quần áo thường ngày đa phần là đồ dưới 200k ko á e<br>
+;> có áo khác là mắc thôi e, tại nghèo á, trong khi thu nhập mình thấp mà mình đầu tư vô quần áo để làm gì e<br>
+;> 
