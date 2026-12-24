@@ -6,4 +6,6 @@
 ;> có áo khác là mắc thôi e, tại nghèo á, trong khi thu nhập mình thấp mà mình đầu tư vô quần áo để làm gì e<br>
 ;> có áo cũ quần cũ a mua lâu thì vài trăm 1 cái có chứ đồ mới a mua để đi làm bây giờ toàn dưới 200k thôi e<br>
 ;> có cái vẫn hơn 200k xíu do săn sale<br>
+;> a mới mua đồ lót trên mạng, giá cũng tốt hơn tiktok á e<br>
+;> a hay mua đồ shoppe tại nó hay có voucher giảm giá nhìu hơn tiktok, nếu mà đợi món đó rẻ nữa thì chắc vài tháng hơn nữa năm nữa may ra rẻ thôi mua lun e<br>
 ;> 
