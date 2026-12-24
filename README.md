@@ -8,4 +8,4 @@
 ;> có cái vẫn hơn 200k xíu do săn sale<br>
 ;> a mới mua đồ lót trên mạng, giá cũng tốt hơn tiktok á e<br>
 ;> a hay mua đồ shoppe tại nó hay có voucher giảm giá nhìu hơn tiktok, nếu mà đợi món đó rẻ nữa thì chắc vài tháng hơn nữa năm nữa may ra rẻ thôi mua lun e<br>
-;> 
+;> tháng này a mua đồ cũng kha khá tiền e
