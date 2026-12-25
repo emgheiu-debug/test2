@@ -5,4 +5,7 @@
 <img width="192" height="256" alt="1798211049679_355417292016876579_8312341677704101526_4909b9170ae8716d2c5f0947659ed5db" src="https://github.com/user-attachments/assets/29e3b0ce-9b96-416a-90b8-bd181a779252" /><br>
 ;> nay a ăn đồ nướng e, giá cả hợp lý ăn oke e, ăn nóng chắc ngong hơn e, định mua chai bia corona 30k nữa mà thôi giờ đang nghèo<br>
 ;> syrup chanh vàng a làm ngon nha chưa có dấu hiệu bị đắng mới nếm thử quá thơm lun e<br>
-;> mới giờ a bùn ngủ quá e
+;> mới giờ a bùn ngủ quá e<br>
+;> a trong mắt e mới tuyệt vời thôi e<br>
+;> chứ trong mắt con già ghét a thì a lười biếng, học dốt, nghèo, cờ bạc, ăn xài, dễ bị thao túng,...<br>
+;>
