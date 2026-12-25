@@ -12,4 +12,7 @@
 ;> đéo có cũng phải có nhe e<br>
 ;> nợ xấu, dựt nợ nữa nhe e =)))<br>
 ;> gì mà cờ bạc đc ăn cả ngã về 0 nữa e =)))<br>
-;> ròi nó rảnh lắm e bỏ tiền ra chạy spam để a mua đồ cho hết tiền nữa nhưng đéo đc
+;> ròi nó rảnh lắm e bỏ tiền ra chạy spam để a mua đồ cho hết tiền nữa nhưng đéo đc<br>
+;> gì mà "ăn là rút, đừng làm tròn" =)))<br>
+;> ăn 10.9 đi làm tròn 15 triệu là trắng tay ý nó nói z<br>
+;> mấy web cờ bạc đó ngta code ra để đi lừa gạt ý e
