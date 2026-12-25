@@ -10,4 +10,5 @@
 ;> chứ trong mắt con già ghét a thì a lười biếng, học dốt, nghèo, cờ bạc, ăn xài, dễ bị thao túng,...<br>
 ;> ừa còn vay nợ, nợ ngập đầu nữa e =)))<br>
 ;> đéo có cũng phải có nhe e<br>
-;> nợ xấu, dựt nợ nữa nhe e =)))
+;> nợ xấu, dựt nợ nữa nhe e =)))<br>
+;> gì mà cờ bạc đc ăn cả ngã về 0 nữa e =)))
