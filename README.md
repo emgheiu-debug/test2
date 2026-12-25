@@ -8,4 +8,5 @@
 ;> mới giờ a bùn ngủ quá e<br>
 ;> a trong mắt e mới tuyệt vời thôi e<br>
 ;> chứ trong mắt con già ghét a thì a lười biếng, học dốt, nghèo, cờ bạc, ăn xài, dễ bị thao túng,...<br>
-;>
+;> ừa còn vay nợ, nợ ngập đầu nữa e =)))<br>
+;> đéo có cũng phải có nhe e
