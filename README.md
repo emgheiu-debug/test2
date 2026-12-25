@@ -11,4 +11,5 @@
 ;> ừa còn vay nợ, nợ ngập đầu nữa e =)))<br>
 ;> đéo có cũng phải có nhe e<br>
 ;> nợ xấu, dựt nợ nữa nhe e =)))<br>
-;> gì mà cờ bạc đc ăn cả ngã về 0 nữa e =)))
+;> gì mà cờ bạc đc ăn cả ngã về 0 nữa e =)))<br>
+;> ròi nó rảnh lắm e bỏ tiền ra chạy spam để a mua đồ cho hết tiền nữa nhưng đéo đc
