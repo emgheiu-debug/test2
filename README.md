@@ -13,4 +13,5 @@
 ;> ở chỗ a làm có thg sinh năm 96 mà sợ nuôi con e<br>
 ;> nuôi ko nổi ý e<br>
 ;> chắc nuôi đủ đầy thì nuôi ko nổi thôi e<br>
-;> nuôi tạm tạm 18 tuổi cho làm công nhân cày hết đời người thế là xong e
+;> nuôi tạm tạm 18 tuổi cho làm công nhân cày hết đời người thế là xong e<br>
+;> a iu ngủ à e, ngủ ngon
