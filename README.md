@@ -7,4 +7,5 @@
 ;> đóng lãi ỉa lun e<br>
 ;> chắc 2 vợ chồng nó vay tiêu dùng maximum mỗi người 100 triệu <br>
 ;> con nó học ngu vs học có nhìu tiền mịa gì đâu mà đổ nợ =))))<br>
+;> chắc nghiệp quật nó đó e<br>
 ;> 
