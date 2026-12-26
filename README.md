@@ -3,4 +3,8 @@
 ;> tết là a có nhiu đó đồ thôi e, ko mua gì hết á e<br>
 ;> con già a ghét nó đổ nợ ròi lên mạng mượn tiền 200 triệu =))), hứa đóng lãi đủ, trả sau 4 tháng =)))<br>
 ;> ai cũng ngu lắm mới cho mượn nói thật e<br>
-;> nó khoe nợ chứ chắc chắn 100% là ko ai cho mượn ròi 200k cũng đéo có nữa nói chi 200 củ
+;> nó khoe nợ chứ chắc chắn 100% là ko ai cho mượn ròi 200k cũng đéo có nữa nói chi 200 củ<br>
+;> đóng lãi ỉa lun e<br>
+;> chắc 2 vợ chồng nó vay tiêu dùng maximum mỗi người 100 triệu <br>
+;> con nó học ngu vs học có nhìu tiền mịa gì đâu mà đổ nợ =))))<br>
+;> 
