@@ -8,4 +8,4 @@
 ;> chắc 2 vợ chồng nó vay tiêu dùng maximum mỗi người 100 triệu <br>
 ;> con nó học ngu vs học có nhìu tiền mịa gì đâu mà đổ nợ =))))<br>
 ;> chắc nghiệp quật nó đó e<br>
-;> 
+;> con nó thì học ngu thôi ròi e, cha mẹ thì đổ nợ mà nuôi chưa xong 2 đứa con e, chắc cho nghỉ học deplay vài năm tự làm có tiền xong học tiếp
