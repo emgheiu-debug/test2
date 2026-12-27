@@ -8,4 +8,5 @@
 ;> mắt 1 mí dính lại thành 2 mí lun, mà nhắm mắt mở mắt ra có cảm giác mí bị dính dính kiểu z<br>
 ;> nói z chứ có tiền lại sợ ngta làm ko vừa ý bị xấu, sợ đau, sợ kiêng ăn đủ thứ ko làm e =)))<br>
 ;> đâu e hô e làm nhìu tiền lắm thì chuyển a vài triệu thử coi<br>
-;> e phong bạc chứ e làm gì có nhìu tiền
+;> e phong bạc chứ e làm gì có nhìu tiền<br>
+;> nói z chứ có cho thì a nhận nghèo thì a ko sĩ =)))
