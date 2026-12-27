@@ -11,4 +11,8 @@
 ;> e phong bạc chứ e làm gì có nhìu tiền<br>
 ;> nói z chứ có cho thì a nhận, nghèo thì a ko sĩ =)))<br>
 ;> a có giận hờn gì e đâu<br>
-;> khuya ròi cũng ngủ đi e
+;> khuya ròi cũng ngủ đi e<br>
+;> giờ a đủ đồ mặc ròi e, chắc tết hong cần mua gì nữa <br>
+;> chanh vàng mỹ bữa a làm uống oke lắm e<br>
+;> nên a mua 2kg về làm nữa<br>
+;> ngủ ngon e, a off à
