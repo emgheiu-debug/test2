@@ -4,4 +4,6 @@
 ;> mới đi tập gym về e<br>
 ;> nửa tháng ròi mới tập lại, chạy ít quá nên tập quài thấy cũng z à e, mà chạy nhìu quá thì ko nổi<br>
 ;> a bận xíu a nhắn sau nhe e<br>
-;> có tiền chắc a đi cắt mí mắt lại, bị dính mí khó chịu lắm e
+;> có tiền chắc a đi cắt mí mắt lại, bị dính mí khó chịu lắm e<br>
+;> mắt 1 mí dính lại thành 2 mí lun, mà nhắm mắt mở mắt ra có cảm giác mí bị dính dính kiểu z<br>
+;> nói z chứ có tiền lại sợ ngta làm ko vừa ý bị xấu, sợ đau, sợ kiêng ăn đủ thứ ko làm e =)))
