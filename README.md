@@ -4,4 +4,5 @@
 ;> mua quài riết mạc lun e<br>
 ;> quần áo đồ lót đủ mặc ròi e<br>
 ;> e ngủ chung a là chắc hay đòi làm tình lắm<br>
-;> ngày nào e cũng nungdf hết
+;> ngày nào e cũng nungdf hết<br>
+;> nửa e làm quen cảm giác bị rờ chêm đi e, bóp dú nữa
