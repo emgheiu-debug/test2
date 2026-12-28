@@ -1,4 +1,5 @@
 ;> a nhô e<br>
 ;> sáng dậy thấy se se lạnh hen e<br>
 ;> a giờ hết mua đồ ròi để dành tiền<br>
-;> mua quài riết mạc lun e
+;> mua quài riết mạc lun e<br>
+;> quần áo đồ lót đủ mặc ròi e
