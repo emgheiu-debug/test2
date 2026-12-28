@@ -3,4 +3,5 @@
 ;> a giờ hết mua đồ ròi để dành tiền<br>
 ;> mua quài riết mạc lun e<br>
 ;> quần áo đồ lót đủ mặc ròi e<br>
-;> e ngủ chung a là chắc hay đòi làm tình lắm
+;> e ngủ chung a là chắc hay đòi làm tình lắm<br>
+;> ngày nào e cũng nungdf hết
