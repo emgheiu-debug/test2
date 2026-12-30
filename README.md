@@ -3,4 +3,6 @@
 ;> giờ bịp thật e, lừa phim rạp xong bấm vô éo coi đc qq gì toàn nhảy ra web cờ bạc online<br>
 ;> công nhân thi lái xe máy dễ thật e, phải chi ngày xưa a thi thì chạy đc nhìu xe hơn<br>
 ;> giờ chia thi xe wave sh350i ròi vision<br>
-;> thi xong chủ nhật a rảnh ý e, có làm gì đâu
+;> thi xong chủ nhật a rảnh ý e, có làm gì đâu<br>
+;> giờ rảnh nằm chèo queo ở phòng ko thì đi ăn la cà quán xá thôi e<br>
+;> a đang coi livestream game kinh dị việt nam mới ra e
