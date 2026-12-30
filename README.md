@@ -10,4 +10,6 @@
 ;> giờ a bùn ngủ quá e, thi bằng lái thì a bỏ ra cỡ 1.5 củ bao trọn gói lun á e<br>
 ;> a ra chỗ thi lái xe toàn xài iphone ko nhìu ng, ngta xài đời mới ko à e<br>
 ;> mấy đứa choi choi giờ xài iphone nhìu, vs tầm tuổi a <br>
-;> 
+;> e ưa ăn sầu riêng hem a ko ưa ăn ngọt nên mua sầu riêng là phải chất lượng loại ngon nào giờ a mới bỏ tiền ra mua 2 trái musanking thôi e<br>
+;> mua sầu riêng thì phải mua loại khui ăn liền kìa e, chứ mua sống về đợi nó chín thì hên xui lắm e<br>
+;> trúng mấy trái non á e, để quài nó đâu có chín đâu e, nhìn khi khui ra còn sống nhăn sượng sượng nữa
