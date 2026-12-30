@@ -18,4 +18,4 @@
 ;> ý là nó sống nó sượng mà ăn ngọt như sầu riêng việt nam thái lan z e, sầu riêng thái thì nó ngọt vừa e<br>
 ;> để tháng sau a ghé sài gòn mua cháo sá sùng ăn e, rất là hiếm chỗ nào bán nên mình phải ăn thử cho biết e<br>
 ;> a thấy sầu malaysia là ăn ngon nhất á e<br>
-;> 
+;> tính ra mình quen cũng gần 3 năm ròi e, mau phếch
