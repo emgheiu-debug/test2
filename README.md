@@ -7,4 +7,7 @@
 ;> giờ rảnh nằm chèo queo ở phòng ko thì đi ăn la cà quán xá thôi e<br>
 ;> a đang coi livestream game kinh dị việt nam mới ra e<br>
 ;> a giờ ước đổi việc khác tốt hơn thôi e<br>
-;> giờ a bùn ngủ quá e, thi bằng lái thì a bỏ ra cỡ 1.5 củ bao trọn gói lun á e
+;> giờ a bùn ngủ quá e, thi bằng lái thì a bỏ ra cỡ 1.5 củ bao trọn gói lun á e<br>
+;> a ra chỗ thi lái xe toàn xài iphone ko nhìu ng, ngta xài đời mới ko à e<br>
+;> mấy đứa choi choi giờ xài iphone nhìu, vs tầm tuổi a <br>
+;> 
