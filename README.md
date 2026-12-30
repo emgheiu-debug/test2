@@ -5,4 +5,6 @@
 ;> giờ chia thi xe wave sh350i ròi vision<br>
 ;> thi xong chủ nhật a rảnh ý e, có làm gì đâu<br>
 ;> giờ rảnh nằm chèo queo ở phòng ko thì đi ăn la cà quán xá thôi e<br>
-;> a đang coi livestream game kinh dị việt nam mới ra e
+;> a đang coi livestream game kinh dị việt nam mới ra e<br>
+;> a giờ ước đổi việc khác tốt hơn thôi e<br>
+;>
