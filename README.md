@@ -1,3 +1,6 @@
 ;> a nhô e<br>
 ;> mé vô xem rạp lậu mà toàn bịp nhảy vô web cờ bạc e<br>
-;> giờ bịp thật e, lừa phim rạp xong bấm vô éo coi đc qq gì toàn nhảy ra web cờ bạc online
+;> giờ bịp thật e, lừa phim rạp xong bấm vô éo coi đc qq gì toàn nhảy ra web cờ bạc online<br>
+;> công nhân thi lái xe máy dễ thật e, phải chi ngày xưa a thi thì chạy đc nhìu xe hơn<br>
+;> giờ chia thi xe wave sh350i ròi vision<br>
+;> thi xong chủ nhật a rảnh ý e, có làm gì đâu
