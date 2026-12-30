@@ -15,4 +15,5 @@
 ;> trúng mấy trái non á e, để quài nó đâu có chín đâu e, nhìn khi khui ra còn sống nhăn sượng sượng nữa<br>
 ;> sầu malaysia nó khác sầu riêng  việt nam thái lan nhìu lắm e<br>
 ;> kiểu nó dẻo vàng ươm ngọt đậm nữa, đợt a mua trúng trái non chẻ đã đời lun<br>
-;> ý là nó sống nó sượng mà ăn ngọt như sầu riêng việt nam thái lan z e, sầu riêng thái thì nó ngọt vừa e
+;> ý là nó sống nó sượng mà ăn ngọt như sầu riêng việt nam thái lan z e, sầu riêng thái thì nó ngọt vừa e<br>
+;> để tháng sau a ghé sài gòn mua cháo sá sùng ăn e, rất là hiếm chỗ nào bán nên mình phải ăn thử cho biết e
