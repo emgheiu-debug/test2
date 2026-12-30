@@ -7,4 +7,4 @@
 ;> giờ rảnh nằm chèo queo ở phòng ko thì đi ăn la cà quán xá thôi e<br>
 ;> a đang coi livestream game kinh dị việt nam mới ra e<br>
 ;> a giờ ước đổi việc khác tốt hơn thôi e<br>
-;>
+;> giờ a bùn ngủ quá e
