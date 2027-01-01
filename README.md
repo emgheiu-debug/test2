@@ -24,4 +24,7 @@
 ;> nghèo mà phải trùm sò thôi e<br>
 ;> mua trên shoppe vs tiktok kìa mới đc hoàn tiền e, mua trên sàn kìa mới hoàn<br>
 ;> mấy cái áo mà ko nón a ít mặc lắm sợ đen<br>
-;> tiền khó kiếm mà e xài sang hết là ko có tiền mà xài đâu, đổ nợ đó
+;> tiền khó kiếm mà e xài sang hết là ko có tiền mà xài đâu, đổ nợ đó<br>
+;> áo đen a mới mua về nhìn đẹp lắm e mới ship về<br>
+<img width="192" height="256" alt="1798776809990_355417292016876579_8312341677704101526_3055b7aca57cd2bfdb0f6d5bf83794d6" src="https://github.com/user-attachments/assets/e2b436a3-10f1-4f60-b515-d4a353b7bfd7" /><br>
+;> sale còn 800k, mặc mát ưng ý thoải mái lun e
