@@ -8,4 +8,6 @@
 <img width="545" height="365" alt="image" src="https://github.com/user-attachments/assets/63478f3c-c4a0-41ce-ac2d-7cae4ccfcab3" /><br>
 ;> áo này mới ra nhìn đẹp vs hay hay hen e<br>
 ;> <img width="280" height="368" alt="image" src="https://github.com/user-attachments/assets/3852412e-d991-4129-8df2-3d3c29905ead" /><br>
-;> a mới đặt cái áo khoác này săn sale thôi e, mặc hằng ngày nó hợp vs nó có nón đi nắng đc
+;> a mới đặt cái áo khoác này săn sale thôi e, mặc hằng ngày nó hợp vs nó có nón đi nắng đc<br>
+<img width="428" height="606" alt="image" src="https://github.com/user-attachments/assets/6b34c3d5-d9d8-4d7b-ba53-f5c18a507d97" /><br>
+;> áo nhìn đẹp á chứ e
