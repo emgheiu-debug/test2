@@ -21,4 +21,6 @@
 ;> cái áo be vs cái quần trên là 2 món cũng 1 triệu 6 ròi e<br>
 ;> áo đen a mua là sale còn 800k<br>
 ;> bởi z a mới thấy mình nghèo so vs mức sống bây giờ<br>
-;> nghèo mà phải trùm sò thôi e
+;> nghèo mà phải trùm sò thôi e<br>
+;> mua trên shoppe vs tiktok kìa mới đc hoàn tiền e, mua trên sàn kìa mới hoàn<br>
+;> mấy cái áo mà ko nón a ít mặc lắm sợ đen
