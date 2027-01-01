@@ -23,4 +23,5 @@
 ;> bởi z a mới thấy mình nghèo so vs mức sống bây giờ<br>
 ;> nghèo mà phải trùm sò thôi e<br>
 ;> mua trên shoppe vs tiktok kìa mới đc hoàn tiền e, mua trên sàn kìa mới hoàn<br>
-;> mấy cái áo mà ko nón a ít mặc lắm sợ đen
+;> mấy cái áo mà ko nón a ít mặc lắm sợ đen<br>
+;> tiền khó kiếm mà e xài sang hết là ko có tiền mà xài đâu, đổ nợ đó
