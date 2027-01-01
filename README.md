@@ -6,4 +6,6 @@
 ;> tháng sau a mua cái quần vải linen 300k nữa chắc hết mua gì ròi e<br>
 ;> có mua kem mỹ phẩm hết thì mua lại thôi e<br>
 ;> a ko có kiếm đc nhìu tiền nên a tiết kiệm, ai cũng mún có tiền để sống thoải mái hơn chứ e<br>
-;> a iu nảy giờ bận e, đợi a xíu e
+;> a iu nảy giờ bận e, đợi a xíu e<br>
+;> tết e về quê đúng hem<br>
+;> a cũng có đi đâu chơi đâu e, cơ bản là càng lớn tết càng ko vui e, tại cơm áo gạo tiền đó e
