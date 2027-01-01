@@ -6,4 +6,6 @@
 ;> chắc đủ thì tầm 5 triệu<br>
 ;> áo thun thì a mặc áo cũ chỉ mua áo khoác vs quần thôi e<br>
 <img width="545" height="365" alt="image" src="https://github.com/user-attachments/assets/63478f3c-c4a0-41ce-ac2d-7cae4ccfcab3" /><br>
-;> áo này mới ra nhìn đẹp vs hay hay hen e
+;> áo này mới ra nhìn đẹp vs hay hay hen e<br>
+;> <img width="280" height="368" alt="image" src="https://github.com/user-attachments/assets/3852412e-d991-4129-8df2-3d3c29905ead" /><br>
+;> a mới đặt cái áo khoác này săn sale thôi e, mặc hằng ngày nó hợp vs nó có nón đi nắng đc
