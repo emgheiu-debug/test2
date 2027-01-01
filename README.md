@@ -16,4 +16,6 @@
 ;> mà chắc a đợi sale, tiết kiệm tiền năm sau mua xe<br>
 ;> lỡ năm sau có việc tốt hơn <br>
 ;> mặc mấy cái áo ko có nón thì mình đội cái nón a mua hôm bữa là xong e<br>
-;> a cũng 6 cái áo khoác ngoài ròi e, 1 cái màu be 1 cái xanh dương, 1 cái xanh lá hay mặc 2 cái đen, 1 cái xám vải nỉ
+;> a cũng 6 cái áo khoác ngoài ròi e, 1 cái màu be 1 cái xanh dương, 1 cái xanh lá hay mặc 2 cái đen, 1 cái xám vải nỉ<br>
+;> để a mua thêm cái quần vải nilen nữa<br>
+;>
