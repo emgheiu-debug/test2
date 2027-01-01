@@ -5,4 +5,5 @@
 ;> cũng dân trả ko chứ ai trả<br>
 ;> tháng sau a mua cái quần vải linen 300k nữa chắc hết mua gì ròi e<br>
 ;> có mua kem mỹ phẩm hết thì mua lại thôi e<br>
-;> a ko có kiếm đc nhìu tiền nên a tiết kiệm, ai cũng mún có tiền để sống thoải mái hơn chứ e
+;> a ko có kiếm đc nhìu tiền nên a tiết kiệm, ai cũng mún có tiền để sống thoải mái hơn chứ e<br>
+;> a iu nảy giờ bận e, đợi a xíu e
