@@ -8,4 +8,6 @@
 ;> a ko có kiếm đc nhìu tiền nên a tiết kiệm, ai cũng mún có tiền để sống thoải mái hơn chứ e<br>
 ;> a iu nảy giờ bận e, đợi a xíu e<br>
 ;> tết e về quê đúng hem<br>
-;> a cũng có đi đâu chơi đâu e, cơ bản là càng lớn tết càng ko vui e, tại cơm áo gạo tiền đó e
+;> a cũng có đi đâu chơi đâu e, cơ bản là càng lớn tết càng ko vui e, tại cơm áo gạo tiền đó e<br>
+;> tết năm nay vẫn còn nghèo nên ko thấy vui e<br>
+;> khuya ròi ngủ đi e
