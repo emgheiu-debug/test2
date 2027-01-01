@@ -10,4 +10,8 @@
 ;> <img width="280" height="368" alt="image" src="https://github.com/user-attachments/assets/3852412e-d991-4129-8df2-3d3c29905ead" /><br>
 ;> a mới đặt cái áo khoác này săn sale thôi e, mặc hằng ngày nó hợp vs nó có nón đi nắng đc<br>
 <img width="428" height="606" alt="image" src="https://github.com/user-attachments/assets/6b34c3d5-d9d8-4d7b-ba53-f5c18a507d97" /><br>
-;> áo nhìn đẹp á chứ e
+;> áo nhìn đẹp á chứ e<br>
+<img width="392" height="565" alt="image" src="https://github.com/user-attachments/assets/e7968537-43fa-4517-bb11-dc35075a717a" /><br>
+;> quần này nhìn đẹp hen e<br>
+;> mà chắc a đợi sale, tiết kiệm tiền năm sau mua xe<br>
+;> lỡ năm sau có việc tốt hơn 
